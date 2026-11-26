@@ -1,0 +1,129 @@
+
+=== Module 1: generating synthetic dataset ===
+Raw dataset saved: 1000 rows x 8 columns
+Duplicate rows in raw data: 30
+
+=== Module 2: cleaning ===
+{
+  "rows_before": 1000,
+  "missing_before": {
+    "Student_Name": 4,
+    "Marks": 20,
+    "Attendance": 19
+  },
+  "department_values_standardized": 119,
+  "unknown_departments": 0,
+  "invalid_marks": 9,
+  "invalid_attendance": 9,
+  "invalid_semester": 0,
+  "duplicates_removed": 30,
+  "rows_dropped_missing_essential": 32,
+  "attendance_filled_with_median": 28,
+  "rows_after": 938,
+  "missing_after": 0
+}
+
+=== Module 3: processing ===
+{'total_records': 938, 'total_students': 194, 'average_marks': 61.91, 'average_attendance': 77.62, 'pass_percentage': 91.9, 'students_below_attendance': 81}
+      Department  Students  Average_Marks  Average_Attendance  Highest_Marks  Lowest_Marks
+        Commerce        36          64.18               79.73          100.0          19.6
+              IT        37          61.99               75.48          100.0           6.4
+Computer Science        42          61.60               77.66           98.5          17.2
+              AI        41          61.51               78.88           98.9          30.7
+      Management        38          60.43               76.22          100.0          24.3
+ Semester  Students  Average_Marks  Average_Attendance
+        1        29          63.98               78.66
+        2        41          61.85               78.32
+        3        27          61.91               75.85
+        4        23          59.00               78.76
+        5        37          62.40               77.55
+        6        37          61.63               76.64
+
+=== Module 4: storing in SQLite and running SQL queries ===
+938 records inserted; students table rows = 194
+
+-- Department-wise average marks (5 rows)
+      department  students  avg_marks  avg_attendance
+        Commerce        36      64.18           79.73
+              IT        37      61.99           75.48
+Computer Science        42      61.60           77.66
+              AI        41      61.51           78.88
+      Management        38      60.43           76.22
+
+-- Semester-wise average marks (6 rows)
+ semester  students  avg_marks
+        1        29      63.98
+        2        41      61.85
+        3        27      61.91
+        4        23      59.00
+        5        37      62.40
+
+-- Top 10 students by average marks (10 rows)
+  student_id student_name department  avg_marks
+S2025MG00074 Kabir Rathod Management      99.98
+S2023CM00048  Rohan Mehta   Commerce      98.04
+S2022CM00143   Karan Iyer   Commerce      95.58
+S2022IT00012   Krish Iyer         IT      92.66
+S2025IT00025 Arjun Rathod         IT      86.30
+
+-- Students with attendance below 75% (81 rows)
+  student_id   student_name department  avg_attendance
+S2022MG00017  Arjun Trivedi Management           48.52
+S2025MG00141      Yash Vyas Management           55.82
+S2025IT00001    Rahul Verma         IT           56.72
+S2023MG00038     Kabir Vyas Management           57.32
+S2024AI00108 Tanvi Kulkarni         AI           57.74
+
+-- Subject-wise pass percentage (marks >= 40) (25 rows)
+                    subject  records  pass_pct
+            Cost Accounting       35    100.00
+Natural Language Processing       41     97.56
+           Data Engineering       41     97.56
+           Machine Learning       40     97.50
+               Business Law       34     97.06
+
+=== Module 6: performance testing (local prototype benchmark) ===
+ Records       Stack  Ingestion_s  Cleaning_s  Storage_s  Analytics_s  Simulated_Latency_s  Total_Time_s
+    1000 Open-Source       0.0030      0.0236     0.0153       0.0060                 0.00        0.0479
+    1000 Proprietary       0.0286      0.0275     0.0353       0.0063                 0.04        0.0977
+    5000 Open-Source       0.0091      0.0450     0.0752       0.0172                 0.00        0.1465
+    5000 Proprietary       0.0502      0.0624     0.0867       0.0146                 0.04        0.2139
+   10000 Open-Source       0.0154      0.0739     0.1158       0.0258                 0.00        0.2309
+   10000 Proprietary       0.0934      0.0978     0.1514       0.0270                 0.08        0.3696
+   50000 Open-Source       0.0632      0.2328     0.3879       0.0973                 0.00        0.7812
+   50000 Proprietary       0.4665      0.4394     0.6978       0.1165                 0.40        1.7202
+
+=== Modules 5 and 7: cost estimation and comparison ===
+      Stack  Monthly_USD  Yearly_USD  Multi_Year_USD  Yearly_INR  Cost_Per_Student_Per_Year_USD
+Open-Source        257.0      3084.0          9252.0    262140.0                           0.62
+Proprietary        368.9      4426.8         13280.4    376278.0                           0.88
+Under the current ASSUMPTIONS, the Open-Source stack is estimated to be cheaper by about $1,342.80 per year. This is an estimate, not a vendor quote.
+
+=== Graphs and diagrams ===
+saved results/graphs/graph1_total_cost.png
+saved results/graphs/graph2_processing_time.png
+saved results/graphs/graph3_cost_breakdown.png
+saved results/graphs/graph4_department_marks.png
+saved results/graphs/graph5_semester_performance.png
+saved results/graphs/graph6_attendance_distribution.png
+saved diagrams/open_source_architecture.png
+saved diagrams/proprietary_architecture.png
+saved diagrams/comparison_architecture.png
+
+=== Tests ===
+                      Test Case Status
+        TC01 Dataset generation   Pass
+   TC02 Missing-value detection   Pass
+         TC03 Duplicate removal   Pass
+             TC04 Data cleaning   Pass
+TC05 Department standardisation   Pass
+        TC06 Database insertion   Pass
+                 TC07 SQL query   Pass
+          TC08 Cost calculation   Pass
+    TC09 Negative cost rejected   Pass
+    TC10 Performance comparison   Pass
+      TC11 Empty input handling   Pass
+        TC12 Processing outputs   Pass
+12 / 12 tests passed
+
+DONE in 14.7 seconds. Start the dashboard with: streamlit run app.py

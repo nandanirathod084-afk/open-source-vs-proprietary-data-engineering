@@ -1,0 +1,738 @@
+{
+ "perf": {
+  "cols": [
+   "Records",
+   "Stack",
+   "Ingestion_s",
+   "Cleaning_s",
+   "Storage_s",
+   "Analytics_s",
+   "Simulated_Latency_s",
+   "Total_Time_s",
+   "Rows_Loaded",
+   "Runs_Averaged"
+  ],
+  "rows": [
+   [
+    "1000",
+    "Open-Source",
+    "0.002",
+    "0.0148",
+    "0.0086",
+    "0.0036",
+    "0.0",
+    "0.029",
+    "938",
+    "3"
+   ],
+   [
+    "1000",
+    "Proprietary",
+    "0.0251",
+    "0.0206",
+    "0.0304",
+    "0.0039",
+    "0.04",
+    "0.08",
+    "938",
+    "3"
+   ],
+   [
+    "5000",
+    "Open-Source",
+    "0.0061",
+    "0.0293",
+    "0.0415",
+    "0.0098",
+    "0.0",
+    "0.0867",
+    "4683",
+    "3"
+   ],
+   [
+    "5000",
+    "Proprietary",
+    "0.0387",
+    "0.0411",
+    "0.051",
+    "0.0091",
+    "0.04",
+    "0.1399",
+    "4683",
+    "3"
+   ],
+   [
+    "10000",
+    "Open-Source",
+    "0.0107",
+    "0.0465",
+    "0.0607",
+    "0.016",
+    "0.0",
+    "0.1339",
+    "9364",
+    "3"
+   ],
+   [
+    "10000",
+    "Proprietary",
+    "0.0722",
+    "0.0614",
+    "0.0991",
+    "0.0154",
+    "0.08",
+    "0.2481",
+    "9364",
+    "3"
+   ],
+   [
+    "50000",
+    "Open-Source",
+    "0.048",
+    "0.1825",
+    "0.264",
+    "0.078",
+    "0.0",
+    "0.5725",
+    "46819",
+    "3"
+   ],
+   [
+    "50000",
+    "Proprietary",
+    "0.371",
+    "0.2407",
+    "0.5074",
+    "0.0764",
+    "0.4",
+    "1.1955",
+    "46819",
+    "3"
+   ]
+  ]
+ },
+ "dept": {
+  "cols": [
+   "Department",
+   "Students",
+   "Average_Marks",
+   "Average_Attendance",
+   "Highest_Marks",
+   "Lowest_Marks"
+  ],
+  "rows": [
+   [
+    "Commerce",
+    "36",
+    "64.18",
+    "79.73",
+    "100.0",
+    "19.6"
+   ],
+   [
+    "IT",
+    "37",
+    "61.99",
+    "75.48",
+    "100.0",
+    "6.4"
+   ],
+   [
+    "Computer Science",
+    "42",
+    "61.6",
+    "77.66",
+    "98.5",
+    "17.2"
+   ],
+   [
+    "AI",
+    "41",
+    "61.51",
+    "78.88",
+    "98.9",
+    "30.7"
+   ],
+   [
+    "Management",
+    "38",
+    "60.43",
+    "76.22",
+    "100.0",
+    "24.3"
+   ]
+  ]
+ },
+ "sem": {
+  "cols": [
+   "Semester",
+   "Students",
+   "Average_Marks",
+   "Average_Attendance"
+  ],
+  "rows": [
+   [
+    "1",
+    "29",
+    "63.98",
+    "78.66"
+   ],
+   [
+    "2",
+    "41",
+    "61.85",
+    "78.32"
+   ],
+   [
+    "3",
+    "27",
+    "61.91",
+    "75.85"
+   ],
+   [
+    "4",
+    "23",
+    "59.0",
+    "78.76"
+   ],
+   [
+    "5",
+    "37",
+    "62.4",
+    "77.55"
+   ],
+   [
+    "6",
+    "37",
+    "61.63",
+    "76.64"
+   ]
+  ]
+ },
+ "totals": {
+  "cols": [
+   "Stack",
+   "Monthly_USD",
+   "Yearly_USD",
+   "Multi_Year_USD",
+   "Yearly_INR",
+   "Cost_Per_Student_Per_Year_USD"
+  ],
+  "rows": [
+   [
+    "Open-Source",
+    "257.0",
+    "3084.0",
+    "9252.0",
+    "262140.0",
+    "0.62"
+   ],
+   [
+    "Proprietary",
+    "368.9",
+    "4426.8",
+    "13280.4",
+    "376278.0",
+    "0.88"
+   ]
+  ]
+ },
+ "cost": {
+  "cols": [
+   "Stack",
+   "Category",
+   "Monthly_USD",
+   "Yearly_USD"
+  ],
+  "rows": [
+   [
+    "Open-Source",
+    "Software / Licensing",
+    "0.0",
+    "0.0"
+   ],
+   [
+    "Open-Source",
+    "Infrastructure",
+    "40.0",
+    "480.0"
+   ],
+   [
+    "Open-Source",
+    "Storage",
+    "2.0",
+    "24.0"
+   ],
+   [
+    "Open-Source",
+    "Maintenance",
+    "200.0",
+    "2400.0"
+   ],
+   [
+    "Open-Source",
+    "Technical Support",
+    "15.0",
+    "180.0"
+   ],
+   [
+    "Proprietary",
+    "Software / Licensing",
+    "251.5",
+    "3018.0"
+   ],
+   [
+    "Proprietary",
+    "Infrastructure",
+    "25.0",
+    "300.0"
+   ],
+   [
+    "Proprietary",
+    "Storage",
+    "2.4",
+    "28.8"
+   ],
+   [
+    "Proprietary",
+    "Maintenance",
+    "60.0",
+    "720.0"
+   ],
+   [
+    "Proprietary",
+    "Technical Support",
+    "30.0",
+    "360.0"
+   ]
+  ]
+ },
+ "tests": {
+  "cols": [
+   "Test Case",
+   "Input",
+   "Expected Output",
+   "Actual Output",
+   "Status"
+  ],
+  "rows": [
+   [
+    "TC01 Dataset generation",
+    "generate_student_data(1000)",
+    "1000 rows, 8 columns",
+    "1000 rows, 8 columns",
+    "Pass"
+   ],
+   [
+    "TC02 Missing-value detection",
+    "3-row table with 1 missing in A and 1 in B",
+    "A=1, B=1",
+    "A=1, B=1",
+    "Pass"
+   ],
+   [
+    "TC03 Duplicate removal",
+    "500 raw rows containing 15 exact duplicates",
+    "No duplicate rows remain",
+    "15 removed, 0 left",
+    "Pass"
+   ],
+   [
+    "TC04 Data cleaning",
+    "3 rows: marks=150, attendance=120, messy department names, text semesters",
+    "Row with marks=150 dropped; attendance 120 replaced; departments standardised; names title-cased; Semester=int",
+    "rows=2, departments=['AI', 'Computer Science'], invalid marks=1, invalid attendance=1, Semester dtype=int64",
+    "Pass"
+   ],
+   [
+    "TC05 Department standardisation",
+    "['it','Comp Sci','ARTIFICIAL INTELLIGENCE','xyz']",
+    "['IT', 'Computer Science', 'AI', None]",
+    "['IT', 'Computer Science', 'AI', None]",
+    "Pass"
+   ],
+   [
+    "TC06 Database insertion",
+    "939 cleaned rows",
+    "939 rows in academic_records",
+    "939 records, 194 students (inserted=939)",
+    "Pass"
+   ],
+   [
+    "TC07 SQL query",
+    "5 demo SQL queries on 1000-row database",
+    "5 departments; SQL result equals Pandas result; 10 top students",
+    "5 departments, match=True, top rows=10",
+    "Pass"
+   ],
+   [
+    "TC08 Cost calculation",
+    "Default assumptions, then server cost +$100",
+    "Monthly = $257.00; after change = $357.00",
+    "Monthly = $257.00; after change = $357.00",
+    "Pass"
+   ],
+   [
+    "TC09 Negative cost rejected",
+    "Negative support cost",
+    "ValueError raised",
+    "ValueError: Assumption 'support_per_month' for Proprietary cannot be negative",
+    "Pass"
+   ],
+   [
+    "TC10 Performance comparison",
+    "Sizes 1000 and 2000, 1 run each, both stacks",
+    "4 timing rows, time > 0, both stacks load same row count",
+    "1000/Open=0.026s; 1000/Prop=0.073s; 2000/Open=0.037s; 2000/Prop=0.086s",
+    "Pass"
+   ],
+   [
+    "TC11 Empty input handling",
+    "Empty DataFrame",
+    "ValueError raised",
+    "ValueError: Input DataFrame is empty - nothing to clean",
+    "Pass"
+   ],
+   [
+    "TC12 Processing outputs",
+    "Top-5 students and attendance < 75% list",
+    "5 rows sorted high->low; all attendance < 75",
+    "5 rows; 71 low-attendance students",
+    "Pass"
+   ]
+  ]
+ },
+ "cmp": {
+  "cols": [
+   "Criteria",
+   "Open-Source Stack",
+   "Proprietary Stack (simulated)",
+   "Basis"
+  ],
+  "rows": [
+   [
+    "Licensing",
+    "Free open licences (e.g. Apache 2.0, PostgreSQL licence)",
+    "Commercial licence / subscription; vendor terms apply",
+    "Descriptive"
+   ],
+   [
+    "Infrastructure requirement",
+    "Must provision & manage own server(s)",
+    "Cloud managed services; needs internet & subscription",
+    "Descriptive"
+   ],
+   [
+    "Technical support",
+    "Community forums; paid support optional",
+    "Vendor SLA-backed support plans",
+    "Descriptive"
+   ],
+   [
+    "Scalability",
+    "3 / 5",
+    "5 / 5",
+    "Team judgement (1-5)"
+   ],
+   [
+    "Interoperability",
+    "5 / 5",
+    "3 / 5",
+    "Team judgement (1-5)"
+   ],
+   [
+    "Ease of maintenance",
+    "2 / 5",
+    "4 / 5",
+    "Team judgement (1-5)"
+   ],
+   [
+    "Vendor independence",
+    "5 / 5",
+    "2 / 5",
+    "Team judgement (1-5)"
+   ],
+   [
+    "Setup speed for beginners",
+    "3 / 5",
+    "4 / 5",
+    "Team judgement (1-5)"
+   ],
+   [
+    "Estimated total cost (per year)",
+    "$3,084",
+    "$4,427",
+    "Estimate (assumption-based)"
+   ],
+   [
+    "Processing time (50,000 records)",
+    "0.573 s",
+    "1.196 s",
+    "Local prototype timing (simulation)"
+   ]
+  ]
+ },
+ "cols": {
+  "cols": [
+   "Column",
+   "Data Type",
+   "Purpose"
+  ],
+  "rows": [
+   [
+    "Student_ID",
+    "Text",
+    "Unique code identifying a student (links records to a student)"
+   ],
+   [
+    "Student_Name",
+    "Text",
+    "Full name of the student (synthetic Indian names)"
+   ],
+   [
+    "Department",
+    "Text",
+    "Academic department (IT, Computer Science, AI, Commerce, Management)"
+   ],
+   [
+    "Semester",
+    "Integer",
+    "Semester number (1-6) in which the subject was studied"
+   ],
+   [
+    "Subject",
+    "Text",
+    "Name of the subject / course"
+   ],
+   [
+    "Marks",
+    "Decimal (0-100)",
+    "Marks obtained out of 100"
+   ],
+   [
+    "Attendance",
+    "Decimal (0-100)",
+    "Attendance percentage for that subject"
+   ],
+   [
+    "Academic_Year",
+    "Text",
+    "Academic year such as 2024-25"
+   ]
+  ]
+ },
+ "top": {
+  "cols": [
+   "Student_ID",
+   "Student_Name",
+   "Department",
+   "Semester",
+   "Academic_Year",
+   "Average_Marks",
+   "Average_Attendance",
+   "Subjects"
+  ],
+  "rows": [
+   [
+    "S2025MG00074",
+    "Kabir Rathod",
+    "Management",
+    "5",
+    "2025-26",
+    "99.98",
+    "60.1",
+    "5"
+   ],
+   [
+    "S2023CM00048",
+    "Rohan Mehta",
+    "Commerce",
+    "2",
+    "2023-24",
+    "98.04",
+    "84.38",
+    "5"
+   ],
+   [
+    "S2022CM00143",
+    "Karan Iyer",
+    "Commerce",
+    "4",
+    "2022-23",
+    "95.58",
+    "78.72",
+    "5"
+   ],
+   [
+    "S2022IT00012",
+    "Krish Iyer",
+    "IT",
+    "1",
+    "2022-23",
+    "92.66",
+    "66.28",
+    "5"
+   ],
+   [
+    "S2025IT00025",
+    "Arjun Rathod",
+    "IT",
+    "6",
+    "2025-26",
+    "86.3",
+    "79.02",
+    "5"
+   ],
+   [
+    "S2022AI00037",
+    "Rohan Verma",
+    "AI",
+    "5",
+    "2022-23",
+    "85.12",
+    "72.08",
+    "5"
+   ],
+   [
+    "S2024MG00173",
+    "Aanya Patel",
+    "Management",
+    "2",
+    "2024-25",
+    "84.9",
+    "77.66",
+    "5"
+   ],
+   [
+    "S2025IT00077",
+    "Khushi Patel",
+    "IT",
+    "1",
+    "2025-26",
+    "84.56",
+    "83.56",
+    "5"
+   ],
+   [
+    "S2025AI00078",
+    "Meet Pandya",
+    "AI",
+    "3",
+    "2025-26",
+    "84.42",
+    "72.64",
+    "5"
+   ],
+   [
+    "S2022CS00102",
+    "Pooja Chauhan",
+    "Computer Science",
+    "6",
+    "2022-23",
+    "84.1",
+    "77.6",
+    "5"
+   ]
+  ]
+ },
+ "clean": {
+  "rows_before": 1000,
+  "missing_before": {
+   "Student_Name": 4,
+   "Marks": 20,
+   "Attendance": 19
+  },
+  "department_values_standardized": 119,
+  "unknown_departments": 0,
+  "invalid_marks": 9,
+  "invalid_attendance": 9,
+  "invalid_semester": 0,
+  "duplicates_removed": 30,
+  "rows_dropped_missing_essential": 32,
+  "attendance_filled_with_median": 28,
+  "rows_after": 938,
+  "missing_after": 0
+ },
+ "raw_head": {
+  "cols": [
+   "Student_ID",
+   "Student_Name",
+   "Department",
+   "Semester",
+   "Subject",
+   "Marks",
+   "Attendance",
+   "Academic_Year"
+  ],
+  "rows": [
+   [
+    "S2022CS00062",
+    "Harsh Rathod",
+    "Computer Science",
+    "2",
+    "Software Engineering",
+    "57.7",
+    "63.2",
+    "2022-23"
+   ],
+   [
+    "S2024AI00183",
+    "Hetal Singh",
+    "AI",
+    "1",
+    "Natural Language Processing",
+    "61.3",
+    "84.9",
+    "2024-25"
+   ],
+   [
+    "S2023CS00136",
+    "Pooja Rathod",
+    "Computer Science",
+    "3",
+    "Compiler Design",
+    "54.6",
+    "54.7",
+    "2023-24"
+   ],
+   [
+    "S2024CM00003",
+    "Neha Gupta",
+    "COMMERCE",
+    "6",
+    "Financial Accounting",
+    "60.4",
+    "76.1",
+    "2024-25"
+   ],
+   [
+    "S2022MG00115",
+    "Aanya Solanki",
+    "Management",
+    "2",
+    "Business Analytics",
+    "64.3",
+    "78.6",
+    "2022-23"
+   ],
+   [
+    "S2024MG00173",
+    "Aanya Patel",
+    "Management",
+    "2",
+    "Business Analytics",
+    "80.2",
+    "62.6",
+    "2024-25"
+   ]
+  ]
+ },
+ "snip": {
+  "gen": "def _inject_issues(df, rng, n_dups):\n    \"\"\"Add realistic data-quality problems (about 1-3% each).\"\"\"\n    n = len(df)\n    df = df.copy()\n    df[\"Department\"] = df[\"Department\"].astype(object)\n    df[\"Student_Name\"] = df[\"Student_Name\"].astype(object)\n\n    def pick(frac):\n        return rng.choice(n, size=max(1, int(n * frac)), replace=False)\n\n    df.loc[pick(0.02), \"Marks\"] = np.nan\n    df.loc[pick(0.02), \"Attendance\"] = np.nan\n    df.loc[pick(0.005), \"Student_Name\"] = np.nan\n    df.loc[pick(0.01), \"Marks\"] = 105.0\n    df.loc[pick(0.01), \"Attendance\"] = 110.0\n    for idx in pick(0.12):\n        canonical = df.at[idx, \"Department\"]\n        if canonical in DEPT_DIRTY_VARIANTS:\n            df.at[idx, \"Department\"] = str(rng.choice(DEPT_DIRTY_VARIANTS[canonical]))\n    if n_dups > 0:\n        dup_rows = df.iloc[rng.choice(n, size=n_dups, replace=True)]\n        df = pd.concat([df, dup_rows], ignore_index=True)\n        df = df.sample(frac=1, random_state=int(rng.integers(1_000_000)))\n    return df.reset_index(drop=True)",
+  "clean": "def standardize_department(value):\n    \"\"\"Map any spelling of a department to its standard name (None if unknown).\"\"\"\n    if pd.isna(value):\n        return None\n    key = \" \".join(str(value).strip().lower().split())\n    return DEPARTMENT_MAP.get(key)",
+  "proc": "def low_attendance_students(df, limit=ATTENDANCE_LIMIT):\n    \"\"\"Students whose average attendance is below ``limit`` percent.\"\"\"\n    s = student_summary(df)\n    return (s[s[\"Average_Attendance\"] < limit]\n            .sort_values(\"Average_Attendance\").reset_index(drop=True))",
+  "db": "class DatabaseManager:\n    \"\"\"Small helper around sqlite3 (works with a file path or ':memory:').\"\"\"\n\n    def __init__(self, db_path=\"database/student_database.db\"):\n        self.db_path = db_path\n        if db_path != \":memory:\":\n            folder = os.path.dirname(db_path)\n            if folder:\n                os.makedirs(folder, exist_ok=True)\n        self.conn = sqlite3.connect(db_path)\n        self.conn.execute(\"PRAGMA foreign_keys = ON\")\n\n    def create_tables(self, reset=True):\n        if reset:\n            self.conn.executescript(\"DROP TABLE IF EXISTS academic_records;\"\n                                    \"DROP TABLE IF EXISTS students;\")\n        self.conn.executescript(SCHEMA)\n        self.conn.commit()\n\n    def insert_dataframe(self, df, batch_size=None):\n        \"\"\"Insert cleaned rows. ``batch_size`` -> insert in batches (used by the\n        simulated Azure SQL loader). Retu",
+  "cost": "def estimate_costs(assumptions=None, workload=None):\n    \"\"\"Monthly and yearly estimated cost per category for each stack.\n\n    Returns a DataFrame: Stack, Category, Monthly_USD, Yearly_USD.\n    \"\"\"\n    assumptions = assumptions or get_default_assumptions()\n    workload = workload or get_default_workload()\n    _validate(assumptions, workload)\n\n    rows = []\n    for stack, a in assumptions.items():\n        monthly = {\n            \"Software / Licensing\": a[\"licensing_per_user\"] * workload[\"dashboard_users\"]\n                                    + a[\"per_pipeline_run\"] * workload[\"pipeline_runs_per_month\"],\n            \"Infrastructure\": a[\"server_vm_per_month\"],\n            \"Storage\": a[\"storage_per_gb\"] * workload[\"storage_gb\"],\n            \"Maintenance\": a[\"admin_hours_per_month\"] * a[\"admin_hourly_rate\"],\n            \"Technical Support\": a[\"support_per_month\"],\n        }\n        for cat in CATEGORIES:\n            rows.append({\"Stack\": stack, \"Category\": cat,\n                         \"Monthly_USD\": round(monthly[cat], 2),\n                         \"Yearly_USD\": round(monthly[cat] * 12, 2)})\n    return pd.DataFrame(rows)",
+  "perf": "def run_open_source_pipeline(csv_path, work_dir):\n    \"\"\"Stack A: Python + Pandas + SQLite (+ SQL analytics).\"\"\"\n    raw, t_ing = _timed(pd.read_csv, csv_path)\n    (cleaned, _), t_clean = _timed(clean_data, raw)\n    db = DatabaseManager(os.path.join(work_dir, \"open_source.db\"))\n    db.create_tables()\n    _, t_store = _timed(db.insert_dataframe, cleaned)\n    _, t_sql = _timed(_run_analytics, db)\n    rows = db.count_rows(\"academic_records\")\n    db.close()\n    return {\"Ingestion_s\": t_ing, \"Cleaning_s\": t_clean, \"Storage_s\": t_store,\n            \"Analytics_s\": t_sql, \"Simulated_Latency_s\": 0.0, \"Rows_Loaded\": rows}"
+ }
+}

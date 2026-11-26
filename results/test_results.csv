@@ -1,0 +1,13 @@
+Test Case,Input,Expected Output,Actual Output,Status
+TC01 Dataset generation,generate_student_data(1000),"1000 rows, 8 columns","1000 rows, 8 columns",Pass
+TC02 Missing-value detection,3-row table with 1 missing in A and 1 in B,"A=1, B=1","A=1, B=1",Pass
+TC03 Duplicate removal,500 raw rows containing 15 exact duplicates,No duplicate rows remain,"15 removed, 0 left",Pass
+TC04 Data cleaning,"3 rows: marks=150, attendance=120, messy department names, text semesters",Row with marks=150 dropped; attendance 120 replaced; departments standardised; names title-cased; Semester=int,"rows=2, departments=['AI', 'Computer Science'], invalid marks=1, invalid attendance=1, Semester dtype=int64",Pass
+TC05 Department standardisation,"['it','Comp Sci','ARTIFICIAL INTELLIGENCE','xyz']","['IT', 'Computer Science', 'AI', None]","['IT', 'Computer Science', 'AI', None]",Pass
+TC06 Database insertion,939 cleaned rows,939 rows in academic_records,"939 records, 194 students (inserted=939)",Pass
+TC07 SQL query,5 demo SQL queries on 1000-row database,5 departments; SQL result equals Pandas result; 10 top students,"5 departments, match=True, top rows=10",Pass
+TC08 Cost calculation,"Default assumptions, then server cost +$100",Monthly = $257.00; after change = $357.00,Monthly = $257.00; after change = $357.00,Pass
+TC09 Negative cost rejected,Negative support cost,ValueError raised,ValueError: Assumption 'support_per_month' for Proprietary cannot be negative,Pass
+TC10 Performance comparison,"Sizes 1000 and 2000, 1 run each, both stacks","4 timing rows, time > 0, both stacks load same row count",1000/Open=0.026s; 1000/Prop=0.073s; 2000/Open=0.037s; 2000/Prop=0.086s,Pass
+TC11 Empty input handling,Empty DataFrame,ValueError raised,ValueError: Input DataFrame is empty - nothing to clean,Pass
+TC12 Processing outputs,Top-5 students and attendance < 75% list,5 rows sorted high->low; all attendance < 75,5 rows; 71 low-attendance students,Pass

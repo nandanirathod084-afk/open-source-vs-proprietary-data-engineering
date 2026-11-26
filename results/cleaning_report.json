@@ -1,0 +1,18 @@
+{
+  "rows_before": 1000,
+  "missing_before": {
+    "Student_Name": 4,
+    "Marks": 20,
+    "Attendance": 19
+  },
+  "department_values_standardized": 119,
+  "unknown_departments": 0,
+  "invalid_marks": 9,
+  "invalid_attendance": 9,
+  "invalid_semester": 0,
+  "duplicates_removed": 30,
+  "rows_dropped_missing_essential": 32,
+  "attendance_filled_with_median": 28,
+  "rows_after": 938,
+  "missing_after": 0
+}

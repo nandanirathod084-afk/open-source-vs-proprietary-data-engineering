@@ -1,0 +1,9 @@
+Column,Data Type,Purpose
+Student_ID,Text,Unique code identifying a student (links records to a student)
+Student_Name,Text,Full name of the student (synthetic Indian names)
+Department,Text,"Academic department (IT, Computer Science, AI, Commerce, Management)"
+Semester,Integer,Semester number (1-6) in which the subject was studied
+Subject,Text,Name of the subject / course
+Marks,Decimal (0-100),Marks obtained out of 100
+Attendance,Decimal (0-100),Attendance percentage for that subject
+Academic_Year,Text,Academic year such as 2024-25

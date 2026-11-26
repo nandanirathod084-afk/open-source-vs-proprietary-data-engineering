@@ -1,0 +1,1001 @@
+Student_ID,Student_Name,Department,Semester,Subject,Marks,Attendance,Academic_Year
+S2022CS00062,Harsh Rathod,Computer Science,2,Software Engineering,57.7,63.2,2022-23
+S2024AI00183,Hetal Singh,AI,1,Natural Language Processing,61.3,84.9,2024-25
+S2023CS00136,Pooja Rathod,Computer Science,3,Compiler Design,54.6,54.7,2023-24
+S2024CM00003,Neha Gupta,COMMERCE,6,Financial Accounting,60.4,76.1,2024-25
+S2022MG00115,Aanya Solanki,Management,2,Business Analytics,64.3,78.6,2022-23
+S2024MG00173,Aanya Patel,Management,2,Business Analytics,80.2,62.6,2024-25
+S2023AI00113,Kabir Singh,AI,6,Statistics for AI,69.9,76.4,2023-24
+S2023MG00066,Hetal Desai,Management,4,Marketing Management,68.6,90.8,2023-24
+S2025IT00091,Zoya Bhatt,IT,5,Data Structures,29.7,82.9,2025-26
+S2024MG00067,Karan Bhatt,Management,3,Organisational Behaviour,59.7,63.3,2024-25
+S2024CS00110,Ananya Singh,Computer Science,5,Software Engineering,46.6,,2024-25
+S2022MG00101,Ananya Joshi,Management,5,Operations Management,57.1,85.0,2022-23
+S2023CM00194,Diya Rathod,Commerce,2,Business Law,56.0,70.0,2023-24
+S2024MG00188,Aanya Verma,Management,6,Organisational Behaviour,60.1,83.6,2024-25
+S2023IT00172,Hetal Vyas,IT,1,Operating Systems,69.9,66.4,2023-24
+S2025MG00185,Jay Solanki,Management,2,Marketing Management,53.3,61.7,2025-26
+S2023MG00033,Parth Bhatt,Management,1,Operations Management,24.3,67.0,2023-24
+S2025AI00006,Nisha Pandya,AI,2,Deep Learning,68.9,76.1,2025-26
+S2023MG00002,Aditya Iyer,Management,2,Business Analytics,45.4,92.3,2023-24
+S2024CM00134,Priya Parmar,Commerce,1,Business Law,29.9,84.4,2024-25
+S2025MG00141,Yash Vyas,MGMT,6,Organisational Behaviour,44.4,65.5,2025-26
+S2023IT00080,Ishaan Nair,IT,5,Computer Networks,58.6,100.0,2023-24
+S2024AI00053,Rohan Vyas,AI,3,Natural Language Processing,57.2,82.6,2024-25
+S2023CS00086,Ishaan Singh,Computer Science,1,Algorithms,77.2,75.0,2023-24
+S2025MG00169,Aanya Jain,MGMT,3,Marketing Management,31.5,91.0,2025-26
+S2023CM00009,Kavya Mehta,Commerce,2,Taxation,48.0,61.2,2023-24
+S2025CS00132,Isha Kulkarni,Computer Science,3,Software Engineering,41.5,79.0,2025-26
+S2023CM00008,Yash Parmar,Commerce,5,Financial Accounting,40.4,73.2,2023-24
+S2023AI00131,Karan Rathod,AI,6,Data Engineering,41.6,79.3,2023-24
+S2025MG00004,Mira Trivedi,Mgmt,3,Business Analytics,70.0,76.2,2025-26
+S2022CS00103,Ishaan Gupta,Computer Science,3,Software Engineering,35.4,76.5,2022-23
+S2022CS00065,Hetal Shah,Computer Science,1,Software Engineering,58.0,84.2,2022-23
+S2025MG00165,Arjun Sharma,Management,5,Human Resources,64.9,92.2,2025-26
+S2023IT00111,Ishaan Desai, IT ,2,Database Systems,49.1,64.0,2023-24
+S2024MG00073,Rahul Desai,Management,3,Organisational Behaviour,75.4,57.9,2024-25
+S2022AI00096,Diya Thakkar,AI,5,Machine Learning,59.2,82.7,2022-23
+S2023CS00136,Pooja Rathod,Computer Science,3,Discrete Mathematics,59.7,54.8,2023-24
+S2025CM00081,Krish Jain,Commerce,6,Cost Accounting,61.1,76.8,2025-26
+S2024AI00160,Aditya Sharma,AI,6,Natural Language Processing,57.8,81.2,2024-25
+S2024CS00121,Aanya Modi,Computer Science,3,Compiler Design,51.3,99.3,2024-25
+S2023MG00066,Hetal Desai,Management,4,Operations Management,71.6,91.3,2023-24
+S2025AI00061,Mira Gupta,AI,4,Natural Language Processing,74.2,48.7,2025-26
+S2024CM00054,Kavya Pandya,Commerce,3,Cost Accounting,86.1,94.2,2024-25
+S2023AI00156,Ishaan Jain,AI,2,Natural Language Processing,61.2,54.0,2023-24
+S2024AI00053,Rohan Vyas,AI,3,Statistics for AI,53.5,86.9,2024-25
+S2022MG00115,Aanya Solanki,Management,2,Marketing Management,72.1,72.3,2022-23
+S2022IT00030,Priya Nair,IT,1,Web Technologies,77.7,84.7,2022-23
+S2022AI00125,Arjun Kulkarni,AI,1,Deep Learning,62.9,73.4,2022-23
+S2025MG00185,Jay Solanki,Management,2,Human Resources,53.5,59.0,2025-26
+S2025CM00104,Pooja Gupta,Commerce,2,Cost Accounting,105.0,79.5,2025-26
+S2022CS00064,Neha Sharma,Computer Science,6,Algorithms,56.2,67.9,2022-23
+S2022CS00062,Harsh Rathod,Computer Science,2,Theory of Computation,51.1,73.1,2022-23
+S2025MG00165,Arjun Sharma,Management,5,Organisational Behaviour,46.6,93.5,2025-26
+S2024MG00007,Krish Reddy,Management,6,Business Analytics,74.9,110.0,2024-25
+S2023IT00138,Harsh Verma,IT,2,Database Systems,57.3,69.2,2023-24
+S2023CM00117,Pooja Desai,Commerce,2,Financial Accounting,69.3,80.4,2023-24
+S2023AI00177,Pooja Reddy,A.I.,5,Statistics for AI,38.7,100.0,2023-24
+S2025MG00162,Ishaan Kulkarni,Management,6,Operations Management,59.9,90.6,2025-26
+S2023IT00111,Ishaan Desai,IT,2,Web Technologies,59.7,63.6,2023-24
+S2024CM00032,Yash Chauhan,Commerce,5,Cost Accounting,78.2,83.7,2024-25
+S2024CS00029,Vivaan Patel,Computer Science,6,Theory of Computation,52.6,49.3,2024-25
+S2022MG00151,Nisha Chauhan,Management,4,Organisational Behaviour,50.0,82.6,2022-23
+S2024MG00129,Aarav Jain,Management,2,Human Resources,57.3,75.9,2024-25
+S2022AI00149,Tanvi Pandya,AI,2,Statistics for AI,60.1,79.1,2022-23
+S2024MG00067,Karan Bhatt,Management,3,Business Analytics,83.2,65.0,2024-25
+S2025CM00059,,commerce,5,Financial Accounting,74.0,92.8,2025-26
+S2023MG00097,Jay Desai,Management,2,Operations Management,74.6,68.2,2023-24
+S2025MG00074,Kabir Rathod,Management,5,Marketing Management,100.0,62.5,2025-26
+S2023CM00180,Nisha Thakkar,Commerce,5,Corporate Finance,80.1,64.2,2023-24
+S2023IT00023,Neha Patel,IT,2,Data Structures,83.5,81.0,2023-24
+S2023IT00111,Ishaan Desai,IT,2,Operating Systems,46.0,61.0,2023-24
+S2023CS00105,Tanvi Trivedi,Computer Science,3,Software Engineering,81.2,85.8,2023-24
+S2022CS00102,Pooja Chauhan,Computer Science,6,Discrete Mathematics,74.2,69.9,2022-23
+S2024MG00173,Aanya Patel,MGMT,2,Operations Management,91.1,93.4,2024-25
+S2023IT00111,Ishaan Desai,IT,2,Data Structures,42.9,60.1,2023-24
+S2024IT00071,Riya Pandya,IT,5,Database Systems,35.3,88.2,2024-25
+S2022MG00017,Arjun Trivedi,Management,4,Human Resources,48.1,46.1,2022-23
+S2024AI00160,Aditya Sharma,AI,6,Machine Learning,49.7,52.8,2024-25
+S2022CM00140,Arjun Bhatt,Commerce,3,Taxation,64.8,66.9,2022-23
+S2025MG00089,Isha Sharma,Management,2,Human Resources,77.9,95.6,2025-26
+S2024IT00127,Kavya Parmar,IT,3,Computer Networks,70.7,97.9,2024-25
+S2022CS00182,Arjun Reddy,Computer Science,4,Algorithms,45.0,93.1,2022-23
+S2025IT00091,Zoya Bhatt,IT,5,Web Technologies,26.2,71.7,2025-26
+S2025CM00099,Hetal Mehta,Commerce,4,Business Law,50.3,100.0,2025-26
+S2023CM00048,Rohan Mehta,Commerce,2,Financial Accounting,98.8,81.9,2023-24
+S2025IT00190,Aditya Iyer,IT,6,Operating Systems,70.8,81.3,2025-26
+S2024AI00057,Ananya Trivedi,ai,5,Data Engineering,40.0,69.8,2024-25
+S2022CM00090,Ishaan Reddy,Commerce,3,Corporate Finance,65.2,86.9,2022-23
+S2025CM00104,Pooja Gupta,Commerce,2,Business Law,42.6,77.6,2025-26
+S2024CS00184,Dhruv Joshi,Computer Science,6,Software Engineering,49.5,83.4,2024-25
+S2023CM00008,Yash Parmar,Commerce,5,Cost Accounting,52.8,77.2,2023-24
+S2024CS00098,Zoya Jain,Computer Science,6,Theory of Computation,73.3,79.0,2024-25
+S2023AI00148,Jay Nair,AI,2,Statistics for AI,61.5,100.0,2023-24
+S2023CM00117,Pooja Desai,Commerce,2,Business Law,62.3,75.2,2023-24
+S2024MG00167,Ananya Gupta,Management,5,Marketing Management,69.4,75.3,2024-25
+S2023IT00138,Harsh Verma,IT,2,Data Structures,64.7,110.0,2023-24
+S2022CM00090,Ishaan Reddy,Commerce,3,Business Law,80.9,86.8,2022-23
+S2025CS00159,Krish Parmar,Comp Sci,2,Compiler Design,77.4,94.8,2025-26
+S2024MG00070,Meet Singh,Management,5,Operations Management,60.4,84.3,2024-25
+S2023AI00150,Meet Modi,AI,1,Statistics for AI,70.6,93.9,2023-24
+S2023AI00093,Aanya Modi,AI,6,Statistics for AI,84.7,85.4,2023-24
+S2025MG00141,Yash Vyas,Management,6,Operations Management,55.1,56.9,2025-26
+S2023MG00088,Jay Iyer,Management,4,Operations Management,54.1,92.9,2023-24
+S2022CS00087,Arjun Thakkar,Computer Science,6,Discrete Mathematics,61.6,92.6,2022-23
+S2025MG00044,Arjun Kulkarni,Management,2,Organisational Behaviour,70.3,96.2,2025-26
+S2025AI00061,Mira Gupta,AI,4,Deep Learning,73.2,63.8,2025-26
+S2023CM00084,Rahul Desai,Commerce,4,Cost Accounting,48.1,91.3,2023-24
+S2022CS00139,Isha Joshi,Computer Science,6,Discrete Mathematics,77.6,81.0,2022-23
+S2025CS00132,Isha Kulkarni,Computer Science,3,Algorithms,26.6,63.9,2025-26
+S2025CM00104,Pooja Gupta,Commerce,2,Corporate Finance,32.4,86.9,2025-26
+S2025MG00018,Hetal Sharma,Management,5,Business Analytics,42.2,72.6,2025-26
+S2023IT00080,Ishaan Nair,IT,5,Web Technologies,68.3,100.0,2023-24
+S2022CS00040,Khushi Modi,Computer Science,3,Algorithms,70.8,74.0,2022-23
+S2024CM00124,Nisha Reddy,Commerce,6,Financial Accounting,78.1,70.2,2024-25
+S2022IT00135,Zoya Chauhan,IT,6,Computer Networks,29.5,64.6,2022-23
+S2025CS00118,Parth Modi,CS,3,Algorithms,42.1,55.4,2025-26
+S2023IT00083,Ananya Chauhan,it,3,Web Technologies,69.6,88.6,2023-24
+S2022IT00030,Priya Nair,IT,1,Computer Networks,96.4,69.4,2022-23
+S2022IT00036,Riya Sharma,IT,4,Database Systems,15.5,74.7,2022-23
+S2022CS00182,Arjun Reddy,Computer Science,4,Theory of Computation,65.0,99.4,2022-23
+S2023CM00060,Aarav Kulkarni,Commerce,3,Cost Accounting,60.0,75.1,2023-24
+S2025CS00132,Isha Kulkarni,Computer Science,3,Compiler Design,22.1,70.9,2025-26
+S2022AI00149,Tanvi Pandya,AI,2,Natural Language Processing,57.4,74.9,2022-23
+S2025CM00099,Hetal Mehta,Commerce,4,Financial Accounting,59.0,100.0,2025-26
+S2024IT00056,Rahul Kulkarni,IT,1,Data Structures,53.1,81.8,2024-25
+S2025MG00165,Arjun Sharma,Management,5,Business Analytics,57.9,100.0,2025-26
+S2022IT00012,Krish Iyer,IT,1,Computer Networks,85.9,71.3,2022-23
+S2023IT00028,Vivaan Vyas,it,6,Data Structures,61.7,84.5,2023-24
+S2023MG00002,Aditya Iyer,Management,2,Human Resources,42.4,97.1,2023-24
+S2022CS00064,Neha Sharma,Computer Science,6,Discrete Mathematics,75.2,51.9,2022-23
+S2023AI00193,Vivaan Desai,AI,4,Data Engineering,72.0,66.5,2023-24
+S2025CS00106,Diya Rathod,Computer Science,2,Theory of Computation,40.6,,2025-26
+S2022CS00147,Yash Jain,Computer Science,5,Discrete Mathematics,69.3,83.3,2022-23
+S2023CM00042,Arjun Jain,Commerce,6,Cost Accounting,72.8,100.0,2023-24
+S2023MG00038,Kabir Vyas,Management,2,Operations Management,61.3,47.4,2023-24
+S2022CM00055,Priya Shah,Commerce,5,Financial Accounting,62.4,61.8,2022-23
+S2023AI00193,Vivaan Desai,AI,4,Machine Learning,82.1,61.2,2023-24
+S2024AI00049,Hetal Rathod,A.I.,2,Machine Learning,,83.6,2024-25
+S2025IT00166,Ishaan Modi,IT,5,Data Structures,49.6,85.7,2025-26
+S2025CM00039,Vivaan Parmar,Commerce,4,Business Law,74.6,100.0,2025-26
+S2022CS00046,Zoya Solanki,Computer Science,6,Theory of Computation,36.2,91.6,2022-23
+S2022CM00109,Sneha Jain,Commerce,2,Business Law,48.0,75.2,2022-23
+S2024MG00073,Rahul Desai,Management,3,Marketing Management,80.2,71.4,2024-25
+S2025CS00159,Krish Parmar,Computer Science,2,Software Engineering,63.2,94.5,2025-26
+S2022CM00109,Sneha Jain,Commerce,2,Corporate Finance,56.7,78.1,2022-23
+S2023AI00179,Mira Iyer,ai,5,Machine Learning,58.7,77.1,2023-24
+S2024IT00015,Arjun Pandya,IT,6,Data Structures,42.3,61.0,2024-25
+S2022CS00182,Arjun Reddy,Computer Science,4,Compiler Design,46.2,96.8,2022-23
+S2025CS00118,Parth Modi,Computer Science,3,Compiler Design,50.3,75.8,2025-26
+S2024MG00128,Aditya Iyer,Management,4,Business Analytics,49.8,71.5,2024-25
+S2024CS00110,Ananya Singh,Computer Science,5,Algorithms,41.9,70.1,2024-25
+S2025MG00185,Jay Solanki,Management,2,Operations Management,57.0,56.3,2025-26
+S2022IT00146,Priya Thakkar,IT,5,Operating Systems,86.8,61.0,2022-23
+S2025IT00026,Aditya Modi,IT,1,Operating Systems,54.8,80.4,2025-26
+S2024MG00007,Krish Reddy,Management,6,Human Resources,56.1,66.7,2024-25
+S2023CS00086,Ishaan Singh,Computer Science,1,Algorithms,77.2,75.0,2023-24
+S2025CS00159,Krish Parmar,Computer Science,2,Theory of Computation,52.9,89.5,2025-26
+S2025IT00192,Nisha Parmar,IT,6,Database Systems,90.2,77.3,2025-26
+S2024AI00063,Rohan Shah,AI,4,Machine Learning,51.6,84.6,2024-25
+S2022CM00090,Ishaan Reddy,Commerce,3,Cost Accounting,64.4,77.9,2022-23
+S2022AI00189,Arjun Rathod,AI,3,Statistics for AI,53.9,84.4,2022-23
+S2024AI00041,Khushi Thakkar,AI,5,Statistics for AI,71.9,76.6,2024-25
+S2022CS00034,Harsh Iyer,Computer Science,5,Discrete Mathematics,49.9,72.1,2022-23
+S2022CS00046,Zoya Solanki,COMPUTER SCIENCE,6,Software Engineering,40.6,73.9,2022-23
+S2024IT00072,Hetal Iyer,IT,2,Data Structures,12.9,73.9,2024-25
+S2023CM00042,Arjun Jain,Commerce,6,Taxation,49.5,100.0,2023-24
+S2025AI00116,Rohan Jain,AI,6,Data Engineering,46.6,78.7,2025-26
+S2022IT00135,Zoya Chauhan,IT,6,Data Structures,38.5,61.0,2022-23
+S2023IT00178,Diya Thakkar,IT,6,Computer Networks,,81.8,2023-24
+S2023AI00113,Kabir Singh,AI,6,Deep Learning,73.4,77.1,2023-24
+S2024MG00167,Ananya Gupta,Management,5,Human Resources,60.9,83.4,2024-25
+S2024CM00054,Kavya Pandya,B.Com,3,Corporate Finance,83.1,82.2,2024-25
+S2023IT00023,Neha Patel,IT,2,Database Systems,89.3,80.8,2023-24
+S2024CM00069,Karan Kulkarni,Commerce,1,Taxation,36.2,86.8,2024-25
+S2025IT00068,Diya Jain,IT,1,Database Systems,55.9,68.4,2025-26
+S2022CS00062,Harsh Rathod,Computer Science,2,Discrete Mathematics,46.3,74.9,2022-23
+S2023AI00150,Meet Modi,AI,1,Data Engineering,60.4,78.6,2023-24
+S2023CM00058,Yash Desai,Commerce,6,Cost Accounting,81.1,72.6,2023-24
+S2025AI00078,Meet Pandya,AI,3,Data Engineering,93.0,72.2,2025-26
+S2025CM00122,Mira Rathod,Commerce,1,Taxation,70.5,100.0,2025-26
+S2025IT00112,Parth Reddy,IT,1,Web Technologies,38.6,76.3,2025-26
+S2023AI00148,Jay Nair,A.I.,2,Natural Language Processing,67.6,98.9,2023-24
+S2022IT00146,Priya Thakkar,IT,5,Database Systems,76.5,56.3,2022-23
+S2022CS00147,Yash Jain,Computer Science,5,Compiler Design,69.9,90.4,2022-23
+S2025AI00186,Vivaan Nair,AI,2,Natural Language Processing,70.6,85.1,2025-26
+S2022AI00149,Tanvi Pandya,AI,2,Deep Learning,54.2,69.2,2022-23
+S2025AI00133,Aarav Bhatt,AI,4,Natural Language Processing,49.9,90.4,2025-26
+S2023CM00180,Nisha Thakkar,Commerce,5,Cost Accounting,63.3,76.7,2023-24
+S2024IT00015,Arjun Pandya,IT,6,Operating Systems,55.0,72.7,2024-25
+S2022IT00012,Krish Iyer,IT,1,Computer Networks,85.9,71.3,2022-23
+S2025CM00154,Diya Jain,Commerce,5,Financial Accounting,72.3,99.4,2025-26
+S2024AI00022,Parth Singh,AI,2,Natural Language Processing,51.2,79.8,2024-25
+S2023CM00180,Nisha Thakkar,Commerce,5,Financial Accounting,90.2,71.3,2023-24
+S2024CS00110,Ananya Singh,Computer Science,5,Compiler Design,105.0,61.8,2024-25
+S2022IT00135,Zoya Chauhan,IT,6,Database Systems,46.6,61.3,2022-23
+S2023AI00156,Ishaan Jain,AI,2,Machine Learning,59.2,64.7,2023-24
+S2023IT00126,Krish Joshi,it,5,Web Technologies,71.1,77.9,2023-24
+S2023AI00193,Vivaan Desai,AI,4,Natural Language Processing,68.6,65.5,2023-24
+S2022IT00146,Priya Thakkar,IT,5,Web Technologies,67.8,73.7,2022-23
+S2025IT00077,Khushi Patel,IT,1,Computer Networks,74.2,88.8,2025-26
+S2024CM00076,Hetal Mehta,Commerce,1,Cost Accounting,73.9,76.8,2024-25
+S2023MG00097,Jay Desai,Management,2,Marketing Management,82.5,58.6,2023-24
+S2023IT00080,Ishaan Nair,IT,5,Data Structures,41.2,84.6,2023-24
+S2025CS00158,Isha Modi,Computer Science,3,Compiler Design,56.3,78.1,2025-26
+S2023CM00082,Jay Parmar,commerce,5,Taxation,49.4,74.7,2023-24
+S2023AI00148,Jay Nair,A.I.,2,Data Engineering,85.7,100.0,2023-24
+S2022CS00065,Hetal Shah,Computer Science,1,Theory of Computation,57.7,74.4,2022-23
+S2023MG00038,Kabir Vyas,management,2,Organisational Behaviour,66.7,57.4,2023-24
+S2025CS00106,Diya Rathod,Computer Science,2,Discrete Mathematics,62.8,92.6,2025-26
+S2023IT00178,Diya Thakkar,IT,6,Web Technologies,105.0,81.6,2023-24
+S2023CS00094,Krish Verma,Computer Science,3,Theory of Computation,71.1,66.6,2023-24
+S2025CM00154,Diya Jain,Commerce,5,Corporate Finance,80.9,93.8,2025-26
+S2025CS00181,Meet Vyas,Computer Science,5,Discrete Mathematics,61.8,62.5,2025-26
+S2022CM00176,Ishaan Verma,commerce,1,Cost Accounting,55.0,85.2,2022-23
+S2022CM00019,Rohan Thakkar,Commerce,2,Cost Accounting,62.1,92.4,2022-23
+S2024AI00016,Hetal Modi,AI,2,Natural Language Processing,51.2,78.9,2024-25
+S2022CS00046,Zoya Solanki,Computer Science,6,Compiler Design,27.8,84.1,2022-23
+S2025IT00190,Aditya Iyer,IT,6,Computer Networks,54.2,60.7,2025-26
+S2023CS00086,Ishaan Singh,Computer Science,1,Discrete Mathematics,72.4,75.1,2023-24
+S2023AI00131,Karan Rathod,AI,6,Statistics for AI,44.1,93.9,2023-24
+S2024IT00119,Neha Modi,it,3,Web Technologies,68.2,77.0,2024-25
+S2024CS00043,Sneha Trivedi,Computer Science,4,Discrete Mathematics,,85.1,2024-25
+S2023CM00009,Kavya Mehta,Commerce,2,Business Law,70.9,71.6,2023-24
+S2023AI00113,Kabir Singh,AI,6,Natural Language Processing,45.4,80.0,2023-24
+S2023CM00009,Kavya Mehta,Commerce,2,Corporate Finance,50.3,63.0,2023-24
+S2022CM00191,Rohan Patel,Commerce,6,Taxation,75.5,87.9,2022-23
+S2023AI00107,Karan Reddy,AI,3,Deep Learning,57.7,95.0,2023-24
+S2023CM00060,Aarav Kulkarni,commerce,3,Corporate Finance,48.1,62.0,2023-24
+S2022AI00096,Diya Thakkar,AI,5,Deep Learning,76.9,86.8,2022-23
+S2022CM00014,Aditya Thakkar,Commerce,1,Taxation,58.0,75.8,2022-23
+S2022CS00147,Yash Jain,Computer Science,5,Software Engineering,75.9,92.8,2022-23
+S2024CM00069,Karan Kulkarni,Commerce,1,Cost Accounting,43.5,78.6,2024-25
+S2025AI00006,Nisha Pandya,AI,2,Statistics for AI,76.0,69.6,2025-26
+S2022CM00168,Mira Thakkar,Commerce,5,Corporate Finance,91.2,83.8,2022-23
+S2025IT00068,Diya Jain,IT,1,Computer Networks,49.4,61.8,2025-26
+S2022CS00040,Khushi Modi,Computer Science,3,Discrete Mathematics,65.1,62.5,2022-23
+S2025MG00004,Mira Trivedi,Management,3,Human Resources,,85.1,2025-26
+S2022CS00137,Priya Mehta,Computer Science,2,Software Engineering,53.3,82.3,2022-23
+S2023IT00126,Krish Joshi,I.T.,5,Data Structures,69.0,84.7,2023-24
+S2025IT00144,Rahul Kulkarni,IT,2,Database Systems,48.9,70.5,2025-26
+S2025CS00132,Isha Kulkarni,Computer Science,3,Theory of Computation,35.9,71.7,2025-26
+S2022IT00030,Priya Nair,IT,1,Database Systems,67.6,72.9,2022-23
+S2022MG00187,Neha Nair,Management,1,Marketing Management,44.3,87.0,2022-23
+S2022CM00143,Karan Iyer,Commerce,4,Financial Accounting,100.0,,2022-23
+S2022CS00062,Harsh Rathod,Computer Science,2,Algorithms,70.1,72.9,2022-23
+S2025MG00162,Ishaan Kulkarni,management,6,Human Resources,66.7,89.8,2025-26
+S2025CM00021,Krish Thakkar,Commerce,5,Business Law,65.7,97.7,2025-26
+S2025CS00181,Meet Vyas,Computer Science,5,Software Engineering,73.1,64.5,2025-26
+S2024CM00076,Hetal Mehta,Commerce,1,Corporate Finance,75.2,80.0,2024-25
+S2024AI00057,Ananya Trivedi,AI,5,Machine Learning,46.5,72.8,2024-25
+S2024AI00005,Karan Bhatt,AI,4,Data Engineering,53.2,86.0,2024-25
+S2023MG00171,Parth Bhatt,Management,5,Organisational Behaviour,35.3,59.7,2023-24
+S2024AI00022,Parth Singh,ai,2,Machine Learning,59.0,78.1,2024-25
+S2024AI00016,Hetal Modi,AI,2,Deep Learning,59.7,82.5,2024-25
+S2022AI00189,Arjun Rathod,AI,3,Machine Learning,48.8,94.7,2022-23
+S2023MG00088,Jay Iyer,Management,4,Business Analytics,,86.9,2023-24
+S2023AI00179,Mira Iyer,AI,5,Statistics for AI,76.3,68.8,2023-24
+S2022CM00014,Aditya Thakkar,Commerce,1,Business Law,51.4,77.9,2022-23
+S2023CS00105,Tanvi Trivedi,Computer Science,3,Theory of Computation,61.6,81.7,2023-24
+S2023IT00020,Aarav Gupta,IT,1,Data Structures,76.4,66.5,2023-24
+S2024MG00070,Meet Singh,Management,5,Organisational Behaviour,70.0,91.9,2024-25
+S2022CS00040,Khushi Modi,Computer Science,3,Software Engineering,49.7,68.3,2022-23
+S2023IT00020,Aarav Gupta,IT,1,Web Technologies,74.0,67.8,2023-24
+S2024CS00098,Zoya Jain,Computer Science,6,Compiler Design,80.9,78.7,2024-25
+S2023MG00033,Parth Bhatt,Management,1,Organisational Behaviour,34.6,68.9,2023-24
+S2022CS00040,Khushi Modi,Computer Science,3,Theory of Computation,61.3,64.2,2022-23
+S2024AI00057,Ananya Trivedi,AI,5,Natural Language Processing,47.4,71.4,2024-25
+S2025AI00120,Tanvi Desai,AI,2,Data Engineering,44.1,84.0,2025-26
+S2023IT00126,Krish Joshi,IT,5,Database Systems,51.1,64.2,2023-24
+S2022CM00055,Priya Shah,Commerce,5,Corporate Finance,53.1,61.3,2022-23
+S2023AI00051,Pooja Reddy,ai,4,Natural Language Processing,50.4,83.7,2023-24
+S2025MG00169,Aanya Jain,Management,3,Organisational Behaviour,41.3,94.3,2025-26
+S2025AI00061,Mira Gupta,AI,4,Statistics for AI,56.0,61.8,2025-26
+S2024AI00050,Pooja Shah,AI,3,Data Engineering,54.7,59.8,2024-25
+S2022IT00031,Mira Reddy,it,2,Data Structures,70.2,63.3,2022-23
+S2022CM00109,Sneha Jain,Commerce,2,Taxation,63.1,68.6,2022-23
+S2025CM00081,Krish Jain,Commerce,6,Financial Accounting,71.8,89.6,2025-26
+S2025AI00174,Kabir Trivedi,AI,1,Data Engineering,84.3,81.7,2025-26
+S2025IT00144,Rahul Kulkarni,IT,2,Data Structures,59.8,82.0,2025-26
+S2025IT00095,Krish Parmar,IT,6,Computer Networks,58.3,65.2,2025-26
+S2023CS00094,Krish Verma,Computer Science,3,Discrete Mathematics,56.5,,2023-24
+S2024AI00041,Khushi Thakkar,AI,5,Natural Language Processing,97.4,66.7,2024-25
+S2022CS00034,Harsh Iyer,Computer Science,5,Compiler Design,51.2,77.7,2022-23
+S2025CM00059,Zoya Bhatt,Commerce,5,Cost Accounting,73.2,94.5,2025-26
+S2022IT00153,Yash Pandya,IT,5,Database Systems,59.8,72.5,2022-23
+S2022CS00147,Yash Jain,Computer Science,5,Theory of Computation,66.6,89.4,2022-23
+S2023AI00131,Karan Rathod,A.I.,6,Deep Learning,40.1,72.6,2023-24
+S2025AI00186,Vivaan Nair,AI,2,Deep Learning,95.0,82.6,2025-26
+S2024IT00015,Arjun Pandya,IT,6,Database Systems,58.4,54.1,2024-25
+S2025CM00059,Zoya Bhatt,Commerce,5,Cost Accounting,73.2,94.5,2025-26
+S2024IT00127,Kavya Parmar,IT,3,Database Systems,78.8,98.7,2024-25
+S2023AI00113,Kabir Singh,AI,6,Data Engineering,68.3,76.8,2023-24
+S2022IT00012,Krish Iyer,IT,1,Data Structures,99.3,61.8,2022-23
+S2025AI00120,Tanvi Desai,AI,2,Statistics for AI,43.6,89.9,2025-26
+S2024AI00053,Rohan Vyas,AI,3,Machine Learning,46.8,71.0,2024-25
+S2025CS00106,Diya Rathod,Computer Science,2,Algorithms,49.2,80.2,2025-26
+S2025CM00021,Krish Thakkar,Commerce,5,Cost Accounting,60.8,83.4,2025-26
+S2025CM00059,Zoya Bhatt,Commerce,5,Business Law,74.6,95.4,2025-26
+S2024IT00072,Hetal Iyer,IT,2,Database Systems,32.4,80.9,2024-25
+S2023CS00094,Krish Verma,Computer Science,3,Algorithms,58.9,87.8,2023-24
+S2022IT00036,Riya Sharma,I.T.,4,Operating Systems,27.6,73.9,2022-23
+S2023IT00079,Pooja Sharma,IT,6,Web Technologies,55.9,94.5,2023-24
+S2025CS00159,Krish Parmar,Computer Science,2,Discrete Mathematics,75.4,100.0,2025-26
+S2022CS00075,Harsh Verma,Computer Science,1,Algorithms,80.5,69.3,2022-23
+S2023IT00138,Harsh Verma,IT,2,Operating Systems,67.9,75.1,2023-24
+S2023IT00126,Krish Joshi,it,5,Web Technologies,71.1,77.9,2023-24
+S2023CS00105,Tanvi Trivedi,Computer Science,3,Compiler Design,98.5,82.9,2023-24
+S2025CM00122,Mira Rathod,Commerce,1,Financial Accounting,48.1,84.4,2025-26
+S2022MG00115,Aanya Solanki,Management,2,Operations Management,74.9,74.2,2022-23
+S2023IT00178,Diya Thakkar,IT,6,Operating Systems,87.5,83.0,2023-24
+S2025CM00021,Krish Thakkar,Commerce,5,Corporate Finance,50.3,100.0,2025-26
+S2022CS00175,Diya Chauhan,Computer Science,4,Discrete Mathematics,78.8,92.2,2022-23
+S2023AI00148,Jay Nair,A.I.,2,Natural Language Processing,67.6,98.9,2023-24
+S2025CM00059,Zoya Bhatt,Commerce,5,Corporate Finance,86.0,100.0,2025-26
+S2024MG00129,,Management,2,Organisational Behaviour,58.9,73.2,2024-25
+S2025MG00004,Mira Trivedi,Management,3,Operations Management,61.1,78.4,2025-26
+S2025IT00001,Rahul Verma,IT,4,Computer Networks,82.2,55.0,2025-26
+S2024AI00049,Hetal Rathod,AI,2,Natural Language Processing,56.7,97.2,2024-25
+S2025MG00004,Mira Trivedi,Management,3,Marketing Management,80.3,81.2,2025-26
+S2025CS00170,Kavya Joshi,COMPUTER SCIENCE,4,Algorithms,70.1,110.0,2025-26
+S2024MG00129,Aarav Jain,Management,2,Operations Management,51.5,88.1,2024-25
+S2024IT00056,Rahul Kulkarni,IT,1,Database Systems,78.1,90.1,2024-25
+S2025MG00162,Ishaan Kulkarni,Management,6,Organisational Behaviour,73.8,95.9,2025-26
+S2023AI00047,Hetal Jain,AI,6,Data Engineering,44.7,55.9,2023-24
+S2025IT00091,Zoya Bhatt,IT,5,Computer Networks,59.6,59.2,2025-26
+S2025CS00118,Parth Modi,COMPUTER SCIENCE,3,Software Engineering,38.9,60.6,2025-26
+S2023CS00085,Isha Verma,Computer Science,6,Compiler Design,48.6,78.7,2023-24
+S2024IT00127,Kavya Parmar,IT,3,Web Technologies,86.8,86.5,2024-25
+S2022CM00140,Arjun Bhatt,COMMERCE,3,Business Law,70.7,74.0,2022-23
+S2024IT00072,Hetal Iyer,IT,2,Operating Systems,27.7,73.6,2024-25
+S2025CS00100,Pooja Parmar,computer science,2,Discrete Mathematics,82.5,70.1,2025-26
+S2024MG00114,Arjun Kulkarni,Management,2,Organisational Behaviour,42.3,82.3,2024-25
+S2023CM00060,Aarav Kulkarni,COMMERCE,3,Financial Accounting,65.1,72.3,2023-24
+S2023CS00086,Ishaan Singh,Computer Science,1,Compiler Design,61.5,71.7,2023-24
+S2023AI00093,Aanya Modi,AI,6,Machine Learning,43.4,79.4,2023-24
+S2025CM00099,Hetal Mehta,Commerce,4,Corporate Finance,41.9,100.0,2025-26
+S2025AI00120,Tanvi Desai,AI,2,Natural Language Processing,38.5,91.1,2025-26
+S2024MG00070,Meet Singh,Management,5,Marketing Management,68.0,88.1,2024-25
+S2023IT00178,Diya Thakkar,IT,6,Database Systems,,72.0,2023-24
+S2023CS00157,Parth Sharma,Computer Science,6,Theory of Computation,45.3,75.5,2023-24
+S2025CS00100,Pooja Parmar,Computer Science,2,Software Engineering,45.8,66.0,2025-26
+S2024IT00056,Rahul Kulkarni,IT,1,Web Technologies,78.4,83.0,2024-25
+S2025CM00104,Pooja Gupta,Commerce,2,Taxation,32.8,84.2,2025-26
+S2023CS00105,Tanvi Trivedi,Computer Science,3,Discrete Mathematics,88.6,68.0,2023-24
+S2023IT00023,Neha Patel, IT ,2,Web Technologies,58.8,75.2,2023-24
+S2024IT00071,Riya Pandya,IT,5,Operating Systems,47.8,97.5,2024-25
+S2023CS00086,Ishaan Singh,Computer Science,1,Software Engineering,75.1,65.5,2023-24
+S2022CS00137,Priya Mehta,Computer Science,2,Discrete Mathematics,48.3,78.5,2022-23
+S2024CS00029,Vivaan Patel,Computer Science,6,Algorithms,61.9,,2024-25
+S2024AI00022,Parth Singh,AI,2,Data Engineering,51.2,86.2,2024-25
+S2022CM00168,Mira Thakkar,Commerce,5,Business Law,60.1,56.0,2022-23
+S2022AI00125,Arjun Kulkarni,AI,1,Deep Learning,62.9,73.4,2022-23
+S2024MG00129,Aarav Jain,Management,2,Marketing Management,50.3,85.5,2024-25
+S2024AI00005,Karan Bhatt,AI,4,Data Engineering,53.2,86.0,2024-25
+S2025AI00133,Aarav Bhatt,AI,4,Machine Learning,48.4,86.8,2025-26
+S2023CM00048,Rohan Mehta,Commerce,2,Taxation,91.4,79.7,2023-24
+S2024AI00011,Rahul Trivedi,AI,6,Data Engineering,76.4,92.3,2024-25
+S2024IT00015,Arjun Pandya,IT,6,Computer Networks,47.2,70.4,2024-25
+S2023MG00038,Kabir Vyas,management,2,Organisational Behaviour,66.7,57.4,2023-24
+S2022IT00153,Yash Pandya,IT,5,Web Technologies,68.7,66.2,2022-23
+S2025AI00155,Vivaan Sharma,AI,1,Deep Learning,60.4,95.2,2025-26
+S2023CM00194,Diya Rathod,Commerce,2,Corporate Finance,58.9,64.9,2023-24
+S2024IT00071,Riya Pandya,IT,5,Data Structures,40.2,83.7,2024-25
+S2023CM00082,Jay Parmar,Commerce,5,Financial Accounting,45.9,60.3,2023-24
+S2024AI00053,Rohan Vyas,AI,3,Deep Learning,67.9,90.6,2024-25
+S2022CM00019,Rohan Thakkar,Commerce,2,Financial Accounting,70.0,92.6,2022-23
+S2023AI00051,Pooja Reddy,AI,4,Data Engineering,63.2,96.9,2023-24
+S2022MG00161,Karan Sharma,management,2,Organisational Behaviour,47.5,86.0,2022-23
+S2025CS00159,Krish Parmar,COMPUTER SCIENCE,2,Algorithms,87.6,93.2,2025-26
+S2024IT00056,Rahul Kulkarni,IT,1,Computer Networks,61.6,75.1,2024-25
+S2023CM00042,Arjun Jain,Commerce,6,Financial Accounting,50.6,90.9,2023-24
+S2024CM00003,Neha Gupta,Commerce,6,Cost Accounting,47.4,72.8,2024-25
+S2024MG00007,Krish Reddy,Management,6,Operations Management,59.4,69.8,2024-25
+S2023IT00079,Pooja Sharma,IT,6,Database Systems,39.3,93.0,2023-24
+S2022MG00101,Ananya Joshi,Management,5,Business Analytics,59.0,78.7,2022-23
+S2023MG00045,Ananya Verma,Management,5,Operations Management,64.3,90.1,2023-24
+S2024CS00121,Aanya Modi,computer science,3,Theory of Computation,47.4,89.8,2024-25
+S2024CM00032,Yash Chauhan,Commerce,5,Corporate Finance,80.6,82.4,2024-25
+S2023CM00117,Pooja Desai,Commerce,2,Taxation,70.1,86.9,2023-24
+S2022CM00090,Ishaan Reddy,Commerce,3,Taxation,59.3,66.1,2022-23
+S2022CS00075,Harsh Verma,Computer Science,1,Theory of Computation,80.2,65.9,2022-23
+S2023IT00023,Neha Patel,IT,2,Computer Networks,62.4,72.1,2023-24
+S2022CS00137,Priya Mehta,Computer Science,2,Compiler Design,66.3,88.8,2022-23
+S2025MG00089,Isha Sharma,Mgmt,2,Business Analytics,86.8,93.9,2025-26
+S2024CM00134,Priya Parmar,Commerce,1,Cost Accounting,42.9,96.7,2024-25
+S2023CS00145,Aditya Kulkarni,Computer Science,2,Compiler Design,40.2,83.2,2023-24
+S2023AI00093,Aanya Modi,AI,6,Deep Learning,68.2,88.8,2023-24
+S2023CM00058,Yash Desai,Commerce,6,Taxation,58.1,66.8,2023-24
+S2024MG00128,Aditya Iyer,Management,4,Marketing Management,60.9,91.0,2024-25
+S2022AI00037,Rohan Verma,AI,5,Deep Learning,83.1,76.2,2022-23
+S2022AI00125,Arjun Kulkarni,A.I.,1,Statistics for AI,63.1,71.5,2022-23
+S2022MG00187,Neha Nair,Management,1,Marketing Management,44.3,87.0,2022-23
+S2024CM00069,Karan Kulkarni,Commerce,1,Corporate Finance,53.9,93.3,2024-25
+S2023CS00157,Parth Sharma,Computer Science,6,Algorithms,76.4,84.8,2023-24
+S2022MG00017,Arjun Trivedi,Management,4,Operations Management,52.0,40.0,2022-23
+S2024MG00152,Rahul Sharma,Management,4,Business Analytics,39.6,50.1,2024-25
+S2022CS00182,Arjun Reddy,Computer Science,4,Software Engineering,63.4,100.0,2022-23
+S2025AI00155,Vivaan Sharma,AI,1,Machine Learning,72.6,100.0,2025-26
+S2023AI00010,Isha Kulkarni,AI,3,Statistics for AI,61.3,54.7,2023-24
+S2022AI00125,Arjun Kulkarni,AI,1,Natural Language Processing,65.5,77.5,2022-23
+S2023AI00177,Pooja Reddy,AI,5,Data Engineering,53.7,87.7,2023-24
+S2022CM00019,Rohan Thakkar,B.Com,2,Taxation,67.7,100.0,2022-23
+S2024AI00022,Parth Singh,AI,2,Statistics for AI,44.6,74.5,2024-25
+S2024AI00011,Rahul Trivedi,AI,6,Statistics for AI,72.4,71.6,2024-25
+S2024AI00005,Karan Bhatt,AI,4,Machine Learning,62.6,84.9,2024-25
+S2025CM00039,Vivaan Parmar,Commerce,4,Corporate Finance,60.7,79.7,2025-26
+S2022IT00012,Krish Iyer,IT,1,Database Systems,100.0,70.8,2022-23
+S2024AI00011,Rahul Trivedi,AI,6,Natural Language Processing,78.1,86.8,2024-25
+S2025IT00190,Aditya Iyer,IT,6,Database Systems,83.8,82.9,2025-26
+S2022CM00055,Priya Shah,Commerce,5,Taxation,63.2,60.9,2022-23
+S2024IT00119,Neha Modi,IT,3,Database Systems,105.0,68.5,2024-25
+S2023AI00107,Karan Reddy,AI,3,Data Engineering,51.1,83.3,2023-24
+S2024AI00183,Hetal Singh,AI,1,Machine Learning,72.9,89.4,2024-25
+S2024AI00005,Karan Bhatt,AI,4,Deep Learning,64.5,77.5,2024-25
+S2022CS00137,Priya Mehta,COMPUTER SCIENCE,2,Algorithms,105.0,82.5,2022-23
+S2024CS00123,Riya Iyer,Computer Science,4,Compiler Design,72.5,62.2,2024-25
+S2022CS00046,Zoya Solanki,Computer Science,6,Discrete Mathematics,39.4,88.5,2022-23
+S2025CS00100,Pooja Parmar,Computer Science,2,Compiler Design,71.7,71.7,2025-26
+S2024CM00003,Neha Gupta,Commerce,6,Corporate Finance,48.8,69.9,2024-25
+S2025CS00158,Isha Modi,Computer Science,3,Discrete Mathematics,78.9,65.0,2025-26
+S2025AI00061,Mira Gupta,Artificial Intelligence,4,Machine Learning,70.0,57.8,2025-26
+S2025MG00074,Kabir Rathod,Management,5,Organisational Behaviour,100.0,57.0,2025-26
+S2023IT00083,Ananya Chauhan,IT,3,Data Structures,58.5,75.7,2023-24
+S2022CS00175,Diya Chauhan,Computer Science,4,Theory of Computation,98.1,83.2,2022-23
+S2022CM00055,Priya Shah,Commerce,5,Cost Accounting,62.9,64.1,2022-23
+S2025IT00025,Arjun Rathod,IT,6,Web Technologies,84.8,84.1,2025-26
+S2023MG00088,Jay Iyer,Management,4,Marketing Management,52.9,99.5,2023-24
+S2023IT00028,Vivaan Vyas,I.T.,6,Computer Networks,53.8,84.9,2023-24
+S2025CM00122,Mira Rathod,Commerce,1,Business Law,49.2,84.8,2025-26
+S2024AI00142,Rahul Desai,AI,5,Statistics for AI,49.0,73.7,2024-25
+S2023CM00060,Aarav Kulkarni,Commerce,3,Taxation,39.5,76.8,2023-24
+S2025CS00181,Meet Vyas,Computer Science,5,Theory of Computation,85.9,57.9,2025-26
+S2022IT00030,Priya Nair,IT,1,Data Structures,73.4,74.9,2022-23
+S2025MG00141,Yash Vyas,Management,6,Business Analytics,49.3,57.6,2025-26
+S2025AI00186,Vivaan Nair,AI,2,Data Engineering,92.9,79.3,2025-26
+S2025AI00006,Nisha Pandya,AI,2,Natural Language Processing,68.2,64.5,2025-26
+S2025IT00092,Kabir Bhatt,IT,5,Data Structures,84.2,83.4,2025-26
+S2022IT00153,Yash Pandya,IT,5,Data Structures,54.1,67.0,2022-23
+S2024CM00032,Yash Chauhan,Commerce,5,Taxation,87.3,76.7,2024-25
+S2023IT00020,Aarav Gupta,IT,1,Computer Networks,55.7,61.4,2023-24
+S2023CM00194,Diya Rathod,Commerce,2,Financial Accounting,60.9,76.5,2023-24
+S2022CS00175,Diya Chauhan,Computer Science,4,Compiler Design,65.9,97.9,2022-23
+S2025IT00068,Diya Jain,IT,1,Operating Systems,68.4,66.2,2025-26
+S2025MG00162,Ishaan Kulkarni,Management,6,Business Analytics,89.3,95.8,2025-26
+S2024AI00005,Karan Bhatt,AI,4,Natural Language Processing,55.6,,2024-25
+S2023IT00138,Harsh Verma,IT,2,Operating Systems,67.9,75.1,2023-24
+S2022CM00090,Ishaan Reddy,Commerce,3,Financial Accounting,50.9,80.8,2022-23
+S2024MG00152,Rahul Sharma,Management,4,Operations Management,52.9,62.2,2024-25
+S2024IT00072,Hetal Iyer,IT,2,Web Technologies,43.2,75.0,2024-25
+S2024AI00041,Khushi Thakkar,AI,5,Data Engineering,69.8,80.0,2024-25
+S2025AI00186,Vivaan Nair,AI,2,Statistics for AI,68.1,82.4,2025-26
+S2023AI00010,Isha Kulkarni,AI,3,Natural Language Processing,50.0,45.4,2023-24
+S2025CS00106,Diya Rathod,Computer Science,2,Compiler Design,49.9,92.4,2025-26
+S2025MG00018,Hetal Sharma,Management,5,Operations Management,52.6,76.6,2025-26
+S2022CM00191,Rohan Patel,Commerce,6,Financial Accounting,69.0,71.4,2022-23
+S2025IT00192,Nisha Parmar,IT,6,Operating Systems,73.0,68.5,2025-26
+S2025IT00025,Arjun Rathod,IT,6,Operating Systems,81.3,81.4,2025-26
+S2023MG00171,Parth Bhatt,Management,5,Operations Management,28.2,59.8,2023-24
+S2023AI00051,Pooja Reddy,AI,4,Deep Learning,52.3,100.0,2023-24
+S2022CS00087,Arjun Thakkar,Computer Science,6,Compiler Design,31.7,97.0,2022-23
+S2023IT00083,Ananya Chauhan,IT,3,Computer Networks,79.9,76.1,2023-24
+S2022CS00102,Pooja Chauhan,COMPUTER SCIENCE,6,Compiler Design,95.9,82.6,2022-23
+S2025MG00169,Aanya Jain,MGMT,3,Business Analytics,105.0,89.4,2025-26
+S2022IT00146,Priya Thakkar,I.T.,5,Data Structures,57.9,79.2,2022-23
+S2025MG00169,Aanya Jain,management,3,Operations Management,31.8,92.3,2025-26
+S2023MG00066,Hetal Desai,Management,4,Human Resources,68.7,92.7,2023-24
+S2023MG00171,Parth Bhatt,Management,5,Business Analytics,,67.5,2023-24
+S2023CM00009,Kavya Mehta,Commerce,2,Financial Accounting,60.3,67.3,2023-24
+S2023CS00035,Arjun Shah,CS,1,Algorithms,74.6,85.6,2023-24
+S2024CS00110,Ananya Singh,Computer Science,5,Discrete Mathematics,40.6,51.5,2024-25
+S2023AI00177,Pooja Reddy,A.I.,5,Deep Learning,42.5,100.0,2023-24
+S2025MG00013,Mira Sharma,Management,1,Operations Management,74.2,79.6,2025-26
+S2025IT00192,Nisha Parmar,IT,6,Web Technologies,81.4,78.3,2025-26
+S2024AI00041,Khushi Thakkar,AI,5,Deep Learning,69.1,72.9,2024-25
+S2024AI00057,Ananya Trivedi,AI,5,Deep Learning,39.4,75.9,2024-25
+S2023AI00131,Karan Rathod,AI,6,Machine Learning,52.0,83.5,2023-24
+S2025AI00120,Tanvi Desai,AI,2,Deep Learning,60.6,98.5,2025-26
+S2024MG00052,Harsh Mehta,Management,1,Organisational Behaviour,66.8,86.4,2024-25
+S2022CS00175,Diya Chauhan,Computer Science,4,Algorithms,66.7,83.2,2022-23
+S2023CS00145,Aditya Kulkarni,Computer Science,2,Theory of Computation,45.0,76.6,2023-24
+S2022CM00140,Arjun Bhatt,Commerce,3,Corporate Finance,75.0,62.9,2022-23
+S2023MG00033,Parth Bhatt,Management,1,Business Analytics,29.3,62.6,2023-24
+S2025IT00095,Krish Parmar,IT,6,Operating Systems,66.9,81.8,2025-26
+S2024IT00119,Neha Modi,IT,3,Computer Networks,87.6,65.5,2024-25
+S2022CM00055,Priya Shah,Commerce,5,Cost Accounting,62.9,64.1,2022-23
+S2023AI00010,Isha Kulkarni,AI,3,Deep Learning,66.4,74.3,2023-24
+S2024MG00052,Harsh Mehta,Management,1,Operations Management,74.9,88.2,2024-25
+S2024AI00050,Pooja Shah,AI,3,Statistics for AI,37.4,56.1,2024-25
+S2023CM00009,Kavya Mehta,Commerce,2,Cost Accounting,61.9,76.0,2023-24
+S2023MG00045,Ananya Verma,Management,5,Marketing Management,48.0,79.8,2023-24
+S2024CM00124,Nisha Reddy,Commerce,6,Taxation,75.9,72.3,2024-25
+S2023MG00002,Aditya Iyer,Management,2,Marketing Management,48.1,87.2,2023-24
+S2022CM00014,Aditya Thakkar,Commerce,1,Corporate Finance,72.2,74.0,2022-23
+S2023CS00157,Parth Sharma,Computer Science,6,Discrete Mathematics,72.1,79.5,2023-24
+S2024AI00142,Rahul Desai,AI,5,Natural Language Processing,54.0,85.0,2024-25
+S2022AI00096,Diya Thakkar,AI,5,Statistics for AI,47.8,80.6,2022-23
+S2022CS00064,Neha Sharma,Computer Science,6,Compiler Design,71.9,73.2,2022-23
+S2024AI00160,Aditya Sharma,AI,6,Statistics for AI,60.1,77.9,2024-25
+S2024AI00022,Parth Singh,AI,2,Deep Learning,62.9,82.2,2024-25
+S2022CS00065,Hetal Shah,Computer Science,1,Compiler Design,54.7,76.0,2022-23
+S2023AI00131,Karan Rathod,AI,6,Natural Language Processing,41.0,75.8,2023-24
+S2025IT00092,Kabir Bhatt,IT,5,Web Technologies,78.4,79.5,2025-26
+S2025IT00077,Khushi Patel,IT,1,Database Systems,94.3,88.2,2025-26
+S2023AI00179,Mira Iyer,AI,5,Data Engineering,76.0,67.6,2023-24
+S2023CM00082,Jay Parmar,Commerce,5,Corporate Finance,59.5,76.6,2023-24
+S2023CM00180,Nisha Thakkar,commerce,5,Taxation,73.3,,2023-24
+S2023CM00042,Arjun Jain,Commerce,6,Business Law,61.7,96.2,2023-24
+S2022CM00176,Ishaan Verma,Commerce,1,Business Law,79.0,74.9,2022-23
+S2023CS00145,Aditya Kulkarni,COMPUTER SCIENCE,2,Discrete Mathematics,47.0,85.6,2023-24
+S2023IT00028,Vivaan Vyas,IT,6,Operating Systems,,80.8,2023-24
+S2023IT00079,Pooja Sharma,IT,6,Data Structures,57.3,97.5,2023-24
+S2022CM00019,Rohan Thakkar,Commerce,2,Business Law,69.1,90.2,2022-23
+S2022CM00143,Karan Iyer,Commerce,4,Business Law,85.7,78.2,2022-23
+S2025CS00118,Parth Modi,computer science,3,Theory of Computation,43.3,62.0,2025-26
+S2025MG00141,Yash Vyas,Management,6,Marketing Management,48.4,42.1,2025-26
+S2023IT00023,Neha Patel,IT,2,Operating Systems,,80.2,2023-24
+S2025AI00174,Kabir Trivedi,AI,1,Natural Language Processing,70.7,95.8,2025-26
+S2022IT00031,Mira Reddy,IT,2,Database Systems,69.1,73.7,2022-23
+S2025AI00133,Aarav Bhatt,AI,4,Machine Learning,48.4,86.8,2025-26
+S2024MG00167,Ananya Gupta,MGMT,5,Operations Management,72.5,64.8,2024-25
+S2024CS00098,Zoya Jain,Computer Science,6,Software Engineering,78.5,77.7,2024-25
+S2024MG00128,Aditya Iyer,Management,4,Human Resources,55.1,76.5,2024-25
+S2024AI00108,Tanvi Kulkarni,AI,2,Natural Language Processing,55.4,110.0,2024-25
+S2023CS00094,Krish Verma,Computer Science,3,Software Engineering,65.9,75.6,2023-24
+S2025IT00112,Parth Reddy,IT,1,Database Systems,43.9,72.7,2025-26
+S2023MG00088,Jay Iyer,Management,4,Organisational Behaviour,52.2,81.4,2023-24
+S2024CM00134,Priya Parmar,Commerce,1,Taxation,19.6,88.7,2024-25
+S2024AI00108,Tanvi Kulkarni,AI,2,Machine Learning,51.5,60.5,2024-25
+S2024MG00163,Pooja Bhatt,Management,3,Business Analytics,65.0,87.5,2024-25
+S2025MG00141,Yash Vyas,Management,6,Human Resources,45.2,57.0,2025-26
+S2023CS00145,Aditya Kulkarni,Computer Science,2,Algorithms,55.1,85.3,2023-24
+S2022CS00103,Ishaan Gupta,Computer Science,3,Algorithms,28.9,90.4,2022-23
+S2022MG00187,Neha Nair,Management,1,Operations Management,48.9,80.0,2022-23
+S2024CS00029,Vivaan Patel,Computer Science,6,Compiler Design,80.4,52.1,2024-25
+S2024MG00052,Harsh Mehta,Management,1,Marketing Management,72.9,85.5,2024-25
+S2024MG00114,Arjun Kulkarni,Management,2,Human Resources,48.2,84.6,2024-25
+S2022CS00164,Aanya Iyer,Computer Science,2,Theory of Computation,57.6,90.0,2022-23
+S2023AI00150,Meet Modi,AI,1,Machine Learning,68.1,79.5,2023-24
+S2025IT00092,Kabir Bhatt,IT,5,Operating Systems,53.6,86.4,2025-26
+S2023MG00171,Parth Bhatt,Management,5,Human Resources,24.5,58.0,2023-24
+S2024IT00072,Hetal Iyer,IT,2,Computer Networks,28.0,77.0,2024-25
+S2023CM00084,Rahul Desai,Commerce,4,Financial Accounting,39.5,86.6,2023-24
+S2022CS00102,Pooja Chauhan,Computer Science,6,Software Engineering,75.4,72.8,2022-23
+S2024CS00029,Vivaan Patel,CS,6,Software Engineering,75.4,61.7,2024-25
+S2024AI00049,Hetal Rathod,AI,2,Statistics for AI,56.4,82.2,2024-25
+S2023IT00172,Hetal Vyas,IT,1,Web Technologies,67.7,79.8,2023-24
+S2024MG00152,Rahul Sharma,Management,4,Organisational Behaviour,48.3,58.3,2024-25
+S2023IT00172,Hetal Vyas,IT,1,Data Structures,70.5,52.9,2023-24
+S2024CS00123,Riya Iyer,Computer Science,4,Theory of Computation,54.8,59.0,2024-25
+S2023AI00177,Pooja Reddy,AI,5,Machine Learning,42.0,100.0,2023-24
+S2024IT00127,Kavya Parmar,I.T.,3,Data Structures,78.6,86.5,2024-25
+S2023MG00038,Kabir Vyas,Management,2,Human Resources,78.7,42.5,2023-24
+S2022AI00037,Rohan Verma,AI,5,Deep Learning,83.1,76.2,2022-23
+S2025IT00025,Arjun Rathod,IT,6,Computer Networks,85.1,76.4,2025-26
+S2022CS00139,Isha Joshi,Computer Science,6,Compiler Design,61.5,84.7,2022-23
+S2024MG00073,Rahul Desai,Management,3,Organisational Behaviour,75.4,57.9,2024-25
+S2022CM00143,Karan Iyer,Commerce,4,Taxation,100.0,84.3,2022-23
+S2022CM00019,Rohan Thakkar,Commerce,2,Corporate Finance,82.8,92.9,2022-23
+S2023CM00082,Jay Parmar,Commerce,5,Cost Accounting,55.5,62.4,2023-24
+S2025CM00021,Krish Thakkar,Commerce,5,Taxation,67.1,,2025-26
+S2025MG00013,Mira Sharma,Management,1,Organisational Behaviour,53.2,67.0,2025-26
+S2025CM00039,Vivaan Parmar,Commerce,4,Cost Accounting,71.1,83.8,2025-26
+S2022CM00191,Rohan Patel,Commerce,6,Corporate Finance,80.3,77.8,2022-23
+S2023AI00150,Meet Modi,AI,1,Natural Language Processing,76.9,89.6,2023-24
+S2024MG00188,,Management,6,Business Analytics,49.3,81.8,2024-25
+S2024CS00098,Zoya Jain,COMPUTER SCIENCE,6,Discrete Mathematics,74.8,89.7,2024-25
+S2023IT00178,Diya Thakkar,IT,6,Data Structures,79.0,90.3,2023-24
+S2024MG00173,Aanya Patel,Management,2,Human Resources,88.2,72.6,2024-25
+S2025CS00170,Kavya Joshi,Computer Science,4,Theory of Computation,80.4,100.0,2025-26
+S2024CM00032,Yash Chauhan,Commerce,5,Financial Accounting,76.4,85.0,2024-25
+S2022MG00115,Aanya Solanki,Management,2,Human Resources,89.8,79.6,2022-23
+S2025IT00166,Ishaan Modi,IT,5,Database Systems,21.8,91.0,2025-26
+S2023AI00010,Isha Kulkarni,AI,3,Data Engineering,85.1,63.3,2023-24
+S2023CS00086,Ishaan Singh,Comp Sci,1,Theory of Computation,67.3,63.2,2023-24
+S2024MG00052,Harsh Mehta,Management,1,Business Analytics,56.7,66.9,2024-25
+S2024CS00043,Sneha Trivedi,Computer Science,4,Algorithms,57.5,87.1,2024-25
+S2022AI00037,Rohan Verma,AI,5,Data Engineering,80.8,76.5,2022-23
+S2024AI00050,Pooja Shah,AI,3,Data Engineering,54.7,59.8,2024-25
+S2023AI00148,Jay Nair,AI,2,Machine Learning,60.0,100.0,2023-24
+S2022MG00187,Neha Nair,Management,1,Human Resources,56.1,80.7,2022-23
+S2025AI00078,Meet Pandya,AI,3,Natural Language Processing,86.0,67.8,2025-26
+S2024MG00070,Meet Singh,Management,5,Human Resources,74.4,86.8,2024-25
+S2025AI00133,Aarav Bhatt,AI,4,Deep Learning,60.4,62.8,2025-26
+S2025IT00166,Ishaan Modi,IT,5,Operating Systems,35.5,84.7,2025-26
+S2025AI00116,Rohan Jain,AI,6,Machine Learning,62.8,85.1,2025-26
+S2022CS00040,Khushi Modi,computer science,3,Compiler Design,67.7,70.1,2022-23
+S2025CM00039,Vivaan Parmar,Commerce,4,Financial Accounting,75.4,89.8,2025-26
+S2023AI00113,Kabir Singh,AI,6,Machine Learning,71.7,69.2,2023-24
+S2025AI00116,Rohan Jain,AI,6,Deep Learning,40.3,78.3,2025-26
+S2024CM00124,Nisha Reddy,Commerce,6,Corporate Finance,50.6,66.7,2024-25
+S2025IT00026,Aditya Modi,IT,1,Data Structures,60.5,71.3,2025-26
+S2025IT00190,Aditya Iyer,IT,6,Web Technologies,54.0,77.7,2025-26
+S2025IT00026,Aditya Modi,IT,1,Web Technologies,54.8,76.6,2025-26
+S2025CS00027,Kavya Sharma,computer science,6,Discrete Mathematics,86.9,62.6,2025-26
+S2023CS00157,Parth Sharma,Computer Science,6,Software Engineering,70.9,86.5,2023-24
+S2025MG00044,Arjun Kulkarni,Mgmt,2,Marketing Management,58.3,74.0,2025-26
+S2022CM00176,Ishaan Verma,Commerce,1,Financial Accounting,70.9,79.7,2022-23
+S2022MG00017,Arjun Trivedi,management,4,Organisational Behaviour,41.3,44.6,2022-23
+S2025IT00001,Rahul Verma,IT,4,Data Structures,63.4,55.5,2025-26
+S2025MG00044,Arjun Kulkarni,Mgmt,2,Business Analytics,46.5,61.5,2025-26
+S2024CM00124,Nisha Reddy,COMMERCE,6,Business Law,65.8,47.5,2024-25
+S2025IT00166,Ishaan Modi,IT,5,Web Technologies,24.5,88.2,2025-26
+S2025IT00068,Diya Jain,IT,1,Data Structures,66.7,69.3,2025-26
+S2025IT00112,Parth Reddy,IT,1,Data Structures,54.3,77.8,2025-26
+S2022CS00065,Hetal Shah,Computer Science,1,Theory of Computation,57.7,74.4,2022-23
+S2023IT00079,Pooja Sharma,IT,6,Operating Systems,69.8,99.7,2023-24
+S2024AI00183,Hetal Singh,AI,1,Machine Learning,72.9,89.4,2024-25
+S2025CS00170,Kavya Joshi,Computer Science,4,Software Engineering,78.3,100.0,2025-26
+S2024AI00063,Rohan Shah,AI,4,Data Engineering,61.1,91.3,2024-25
+S2025AI00133,Aarav Bhatt,AI,4,Data Engineering,66.1,61.9,2025-26
+S2024MG00163,Pooja Bhatt,Management,3,Operations Management,66.1,92.3,2024-25
+S2022CM00168,Mira Thakkar,Commerce,5,Taxation,77.1,69.8,2022-23
+S2022AI00037,Rohan Verma,AI,5,Statistics for AI,98.9,63.8,2022-23
+S2024IT00071,Riya Pandya, IT ,5,Computer Networks,41.7,99.6,2024-25
+S2023IT00172,Hetal Vyas,IT,1,Computer Networks,62.2,68.6,2023-24
+S2022CM00140,Arjun Bhatt,Commerce,3,Financial Accounting,86.8,67.4,2022-23
+S2024MG00067,Karan Bhatt,Management,3,Operations Management,68.7,66.9,2024-25
+S2025MG00185,Jay Solanki,Management,2,Organisational Behaviour,53.0,64.3,2025-26
+S2024MG00173,Aanya Patel,Management,2,Marketing Management,88.6,73.1,2024-25
+S2022MG00187,Neha Nair,Mgmt,1,Organisational Behaviour,37.5,83.1,2022-23
+S2025IT00092,Kabir Bhatt,IT,5,Computer Networks,62.6,84.6,2025-26
+S2025IT00190,Aditya Iyer,IT,6,Data Structures,53.1,71.5,2025-26
+S2022MG00151,Nisha Chauhan,Management,4,Marketing Management,43.7,65.7,2022-23
+S2023CM00060,Aarav Kulkarni,Commerce,3,Business Law,59.4,72.2,2023-24
+S2025CS00132,Isha Kulkarni,Computer Science,3,Algorithms,26.6,63.9,2025-26
+S2022MG00151,Nisha Chauhan,Management,4,Operations Management,53.8,71.2,2022-23
+S2023AI00047,Hetal Jain,AI,6,Natural Language Processing,56.4,75.8,2023-24
+S2025CM00081,Krish Jain,Commerce,6,Taxation,69.5,68.8,2025-26
+S2022CS00102,Pooja Chauhan,Comp Sci,6,Algorithms,95.7,77.2,2022-23
+S2025CS00027,Kavya Sharma,Computer Science,6,Software Engineering,88.4,76.2,2025-26
+S2022MG00151,Nisha Chauhan,Management,4,Human Resources,42.4,70.1,2022-23
+S2023CS00085,Isha Verma,Computer Science,6,Theory of Computation,43.1,53.7,2023-24
+S2024MG00188,Aanya Verma,Management,6,Marketing Management,33.8,84.9,2024-25
+S2022CS00102,Pooja Chauhan,Computer Science,6,Theory of Computation,79.3,85.5,2022-23
+S2022IT00012,Krish Iyer,IT,1,Web Technologies,90.4,67.9,2022-23
+S2024MG00070,Meet Singh,Management,5,Business Analytics,72.6,87.2,2024-25
+S2023IT00083,Ananya Chauhan,IT,3,Operating Systems,77.6,91.4,2023-24
+S2024AI00011,Rahul Trivedi,AI,6,Deep Learning,61.9,76.5,2024-25
+S2025IT00192,Nisha Parmar,IT,6,Data Structures,68.2,,2025-26
+S2024CM00134,Priya Parmar,Commerce,1,Corporate Finance,27.3,100.0,2024-25
+S2024MG00163,Pooja Bhatt,Management,3,Marketing Management,50.6,86.5,2024-25
+S2024IT00119,Neha Modi,IT,3,Data Structures,91.0,79.7,2024-25
+S2023AI00179,Mira Iyer,AI,5,Deep Learning,79.7,61.3,2023-24
+S2025CS00027,Kavya Sharma,Computer Science,6,Compiler Design,70.0,66.9,2025-26
+S2023CS00130,Rahul Thakkar,Comp Sci,1,Theory of Computation,62.7,81.5,2023-24
+S2023IT00172,Hetal Vyas,IT,1,Database Systems,72.1,72.4,2023-24
+S2025IT00095,Krish Parmar,I.T.,6,Web Technologies,62.7,70.4,2025-26
+S2025IT00025,Arjun Rathod,it,6,Database Systems,90.0,,2025-26
+S2022CS00164,Aanya Iyer,Computer Science,2,Software Engineering,79.9,100.0,2022-23
+S2025IT00166,Ishaan Modi,IT,5,Computer Networks,31.5,77.9,2025-26
+S2022CS00034,Harsh Iyer,Computer Science,5,Theory of Computation,58.9,78.7,2022-23
+S2022CM00014,Aditya Thakkar,Commerce,1,Cost Accounting,55.9,73.4,2022-23
+S2022IT00146,Priya Thakkar,IT,5,Computer Networks,71.7,64.8,2022-23
+S2023MG00097,Jay Desai,management,2,Business Analytics,62.6,78.0,2023-24
+S2022CS00064,Neha Sharma,Comp Sci,6,Theory of Computation,68.0,60.7,2022-23
+S2024MG00067,Karan Bhatt,Management,3,Marketing Management,62.3,73.6,2024-25
+S2023IT00126,Krish Joshi,IT,5,Operating Systems,74.7,84.5,2023-24
+S2024MG00188,Aanya Verma,Management,6,Human Resources,58.5,82.4,2024-25
+S2023CS00035,Arjun Shah,COMPUTER SCIENCE,1,Compiler Design,60.7,80.0,2023-24
+S2022MG00017,Arjun Trivedi,Management,4,Marketing Management,51.4,44.8,2022-23
+S2024AI00016,Hetal Modi,Artificial Intelligence,2,Machine Learning,60.5,73.3,2024-25
+S2025MG00089,Isha Sharma,Management,2,Operations Management,78.1,100.0,2025-26
+S2025AI00120,Tanvi Desai,AI,2,Machine Learning,30.7,,2025-26
+S2025CM00154,Diya Jain,B.Com,5,Taxation,80.9,94.0,2025-26
+S2024MG00152,Rahul Sharma,Management,4,Marketing Management,48.1,56.3,2024-25
+S2024AI00050,Pooja Shah,ai,3,Natural Language Processing,48.2,65.6,2024-25
+S2024MG00188,Aanya Verma,Management,6,Operations Management,65.9,82.3,2024-25
+S2024MG00073,Rahul Desai,Management,3,Human Resources,72.4,61.2,2024-25
+S2024AI00063,Rohan Shah,A.I.,4,Statistics for AI,52.0,100.0,2024-25
+S2025MG00165,Arjun Sharma,Management,5,Marketing Management,57.2,80.0,2025-26
+S2024MG00173,Aanya Patel,Management,2,Organisational Behaviour,76.4,86.6,2024-25
+S2025CM00081,Krish Jain,Commerce,6,Business Law,49.7,69.4,2025-26
+S2025AI00006,Nisha Pandya,AI,2,Machine Learning,73.1,77.3,2025-26
+S2023AI00047,Hetal Jain,AI,6,Machine Learning,48.6,62.0,2023-24
+S2025IT00026,Aditya Modi,IT,1,Database Systems,39.8,77.9,2025-26
+S2023MG00097,Jay Desai,Management,2,Organisational Behaviour,84.9,63.7,2023-24
+S2024AI00142,Rahul Desai,AI,5,Machine Learning,56.4,86.2,2024-25
+S2025AI00174,Kabir Trivedi,AI,1,Deep Learning,89.8,86.3,2025-26
+S2023AI00156,Ishaan Jain,AI,2,Statistics for AI,50.0,66.0,2023-24
+S2025IT00144,Rahul Kulkarni, IT ,2,Operating Systems,62.0,69.3,2025-26
+S2025MG00165,Arjun Sharma,Management,5,Operations Management,60.8,110.0,2025-26
+S2025AI00155,Vivaan Sharma,AI,1,Statistics for AI,69.3,97.9,2025-26
+S2024CM00124,Nisha Reddy,Commerce,6,Cost Accounting,56.1,69.4,2024-25
+S2025CM00021,Krish Thakkar,Commerce,5,Financial Accounting,41.0,94.0,2025-26
+S2023CM00058,Yash Desai,Commerce,6,Financial Accounting,,51.0,2023-24
+S2024AI00041,Khushi Thakkar,AI,5,Machine Learning,82.7,58.1,2024-25
+S2023CS00145,Aditya Kulkarni,Computer Science,2,Software Engineering,47.6,84.3,2023-24
+S2022MG00115,Aanya Solanki,Management,2,Organisational Behaviour,62.5,81.1,2022-23
+S2023IT00138,Harsh Verma,Information Technology,2,Computer Networks,57.1,61.8,2023-24
+S2025CS00118,Parth Modi,Computer Science,3,Discrete Mathematics,44.4,,2025-26
+S2023AI00156,Ishaan Jain,AI,2,Data Engineering,44.0,60.9,2023-24
+S2023IT00028,Vivaan Vyas,IT,6,Database Systems,62.2,85.1,2023-24
+S2024IT00119,Neha Modi,IT,3,Operating Systems,,68.5,2024-25
+S2023IT00138,Harsh Verma,I.T.,2,Web Technologies,66.2,65.9,2023-24
+S2025AI00186,Vivaan Nair,AI,2,Machine Learning,68.0,87.3,2025-26
+S2022AI00149,Tanvi Pandya,AI,2,Data Engineering,52.2,80.6,2022-23
+S2025MG00185,Jay Solanki,Management,2,Organisational Behaviour,53.0,64.3,2025-26
+S2022CM00140,Arjun Bhatt,Commerce,3,Cost Accounting,72.2,62.6,2022-23
+S2024CS00184,Dhruv Joshi,Computer Science,6,Theory of Computation,37.7,90.5,2024-25
+S2024AI00057,Ananya Trivedi,AI,5,Statistics for AI,46.8,76.1,2024-25
+S2024AI00108,Tanvi Kulkarni,AI,2,Deep Learning,62.2,45.7,2024-25
+S2025IT00091,Zoya Bhatt,IT,5,Database Systems,55.3,76.9,2025-26
+S2024MG00114,Arjun Kulkarni,Management,2,Operations Management,64.1,76.4,2024-25
+S2025MG00013,Mira Sharma,Management,1,Marketing Management,66.8,85.7,2025-26
+S2023MG00066,Hetal Desai,Management,4,Organisational Behaviour,34.4,92.0,2023-24
+S2024MG00163,Pooja Bhatt,Management,3,Organisational Behaviour,61.1,79.4,2024-25
+S2025CM00099,Hetal Mehta,Commerce,4,Cost Accounting,48.2,100.0,2025-26
+S2022AI00037,Rohan Verma,A.I.,5,Machine Learning,76.8,75.7,2022-23
+S2025MG00013,Mira Sharma,Management,1,Human Resources,66.2,73.7,2025-26
+S2023CM00008,Yash Parmar,Commerce,5,Corporate Finance,49.6,71.8,2023-24
+S2022AI00096,Diya Thakkar,AI,5,Data Engineering,75.2,84.9,2022-23
+S2024CS00121,Aanya Modi,Computer Science,3,Discrete Mathematics,60.8,83.6,2024-25
+S2025MG00074,Kabir Rathod,Management,5,Operations Management,100.0,60.4,2025-26
+S2025CM00122,Mira Rathod,B.Com,1,Cost Accounting,65.0,93.1,2025-26
+S2022CM00143,Karan Iyer,Commerce,4,Corporate Finance,100.0,80.2,2022-23
+S2022MG00161,Karan Sharma,Management,2,Operations Management,72.7,91.2,2022-23
+S2024AI00005,Karan Bhatt,AI,4,Statistics for AI,47.1,73.5,2024-25
+S2023AI00107,Karan Reddy,AI,3,Natural Language Processing,80.0,88.0,2023-24
+S2025CS00181,Meet Vyas,Computer Science,5,Algorithms,69.6,65.9,2025-26
+S2025AI00116,Rohan Jain,AI,6,Natural Language Processing,40.3,76.1,2025-26
+S2022CS00046,Zoya Solanki,Computer Science,6,Algorithms,34.3,92.9,2022-23
+S2023IT00028,Vivaan Vyas,it,6,Web Technologies,60.2,78.6,2023-24
+S2023AI00010,Isha Kulkarni,AI,3,Machine Learning,49.7,62.5,2023-24
+S2024IT00056,Rahul Kulkarni,IT,1,Operating Systems,72.3,85.4,2024-25
+S2025AI00155,Vivaan Sharma,AI,1,Natural Language Processing,60.7,100.0,2025-26
+S2024MG00167,Ananya Gupta,Management,5,Organisational Behaviour,89.9,69.5,2024-25
+S2025CS00024,Nisha Modi,Computer Science,5,Discrete Mathematics,77.0,49.0,2025-26
+S2023CM00058,Yash Desai,Commerce,6,Business Law,82.4,64.3,2023-24
+S2023CM00008,Yash Parmar,Commerce,5,Business Law,56.5,63.4,2023-24
+S2024AI00160,Aditya Sharma,AI,6,Data Engineering,53.3,85.7,2024-25
+S2024CM00076,Hetal Mehta,Commerce,1,Business Law,55.5,67.9,2024-25
+S2022IT00031,Mira Reddy,IT,2,Web Technologies,73.3,73.0,2022-23
+S2024CM00003,Neha Gupta,Commerce,6,Taxation,61.5,72.0,2024-25
+S2022IT00135,Zoya Chauhan,IT,6,Operating Systems,37.6,63.8,2022-23
+S2023MG00045,Ananya Verma,Management,5,Human Resources,62.7,65.3,2023-24
+S2022IT00031,Mira Reddy,IT,2,Computer Networks,78.3,80.0,2022-23
+S2023CM00048,Rohan Mehta,Commerce,2,Cost Accounting,100.0,79.4,2023-24
+S2022CS00065,Hetal Shah,Computer Science,1,Discrete Mathematics,68.8,78.2,2022-23
+S2023MG00033,Parth Bhatt,Management,1,Organisational Behaviour,34.6,68.9,2023-24
+S2024AI00016,Hetal Modi,AI,2,Statistics for AI,45.7,76.8,2024-25
+S2023CM00194,Diya Rathod,Commerce,2,Taxation,48.7,110.0,2023-24
+S2025CS00132,Isha Kulkarni,Computer Science,3,Discrete Mathematics,30.6,79.1,2025-26
+S2022AI00125,Arjun Kulkarni,AI,1,Data Engineering,60.8,,2022-23
+S2022AI00096,Diya Thakkar,AI,5,Natural Language Processing,86.9,91.4,2022-23
+S2025CM00154,Diya Jain,Commerce,5,Cost Accounting,74.2,88.9,2025-26
+S2022CM00176,Ishaan Verma,Commerce,1,Corporate Finance,73.3,78.7,2022-23
+S2023CM00008,Yash Parmar,Commerce,5,Taxation,43.6,65.4,2023-24
+S2025MG00169,Aanya Jain,Management,3,Human Resources,38.5,83.6,2025-26
+S2024CS00098,Zoya Jain,Computer Science,6,Algorithms,76.7,70.7,2024-25
+S2023CM00180,Nisha Thakkar,Commerce,5,Business Law,77.2,56.7,2023-24
+S2022CS00175,Diya Chauhan,COMPUTER SCIENCE,4,Software Engineering,88.2,84.2,2022-23
+S2022CS00139,Isha Joshi,Computer Science,6,Software Engineering,69.8,71.8,2022-23
+S2025AI00155,Vivaan Sharma,AI,1,Data Engineering,84.4,97.8,2025-26
+S2023AI00047,Hetal Jain,AI,6,Statistics for AI,42.9,64.7,2023-24
+S2025AI00133,Aarav Bhatt,AI,4,Statistics for AI,52.6,73.0,2025-26
+S2022MG00161,Karan Sharma,Management,2,Marketing Management,66.4,85.2,2022-23
+S2025IT00144,Rahul Kulkarni,IT,2,Computer Networks,50.0,84.1,2025-26
+S2023MG00171,Parth Bhatt,Management,5,Marketing Management,,61.8,2023-24
+S2025IT00001,Rahul Verma,IT,4,Database Systems,72.3,54.5,2025-26
+S2023CS00035,Arjun Shah,Computer Science,1,Software Engineering,59.3,71.9,2023-24
+S2024CM00003,Neha Gupta,Commerce,6,Business Law,53.8,62.4,2024-25
+S2025CS00100,Pooja Parmar,Computer Science,2,Algorithms,64.1,68.7,2025-26
+S2025AI00078,Meet Pandya,AI,3,Statistics for AI,86.9,74.8,2025-26
+S2022CS00182,Arjun Reddy,Computer Science,4,Discrete Mathematics,43.9,97.6,2022-23
+S2022CS00137,Priya Mehta,Computer Science,2,Theory of Computation,63.2,74.8,2022-23
+S2025CS00024,Nisha Modi,Computer Science,5,Compiler Design,41.8,65.5,2025-26
+S2025CS00170,Kavya Joshi,Computer Science,4,Discrete Mathematics,69.8,,2025-26
+S2022IT00031,Mira Reddy,IT,2,Operating Systems,71.9,60.4,2022-23
+S2022IT00153,Yash Pandya,IT,5,Operating Systems,64.5,65.2,2022-23
+S2025CS00158,Isha Modi,Comp Sci,3,Algorithms,73.5,71.3,2025-26
+S2025AI00078,Meet Pandya,AI,3,Machine Learning,72.5,73.1,2025-26
+S2025AI00006,Nisha Pandya,AI,2,Data Engineering,65.7,70.3,2025-26
+S2024CS00043,Sneha Trivedi,Computer Science,4,Theory of Computation,63.4,85.0,2024-25
+S2025MG00185,Jay Solanki,Management,2,Business Analytics,63.4,70.9,2025-26
+S2024AI00142,Rahul Desai,AI,5,Data Engineering,35.7,74.6,2024-25
+S2024AI00108,Tanvi Kulkarni,AI,2,Data Engineering,52.2,52.6,2024-25
+S2023CM00058,Yash Desai,Commerce,6,Corporate Finance,96.2,56.2,2023-24
+S2025CM00104,Pooja Gupta,Commerce,2,Financial Accounting,44.4,77.6,2025-26
+S2024AI00063,Rohan Shah,AI,4,Natural Language Processing,56.3,100.0,2024-25
+S2022CS00139,Isha Joshi,Computer Science,6,Algorithms,66.7,77.9,2022-23
+S2025IT00001,Rahul Verma,IT,4,Web Technologies,67.5,60.7,2025-26
+S2024CS00043,Sneha Trivedi,Computer Science,4,Software Engineering,65.4,74.4,2024-25
+S2025CS00181,Meet Vyas,Computer Science,5,Compiler Design,63.5,73.0,2025-26
+S2025CS00027,Kavya Sharma,Computer Science,6,Theory of Computation,70.0,63.7,2025-26
+S2024AI00057,Ananya Trivedi,AI,5,Deep Learning,39.4,75.9,2024-25
+S2022MG00151,Nisha Chauhan,Management,4,Business Analytics,57.9,110.0,2022-23
+S2024MG00128,Aditya Iyer,Management,4,Organisational Behaviour,44.9,80.9,2024-25
+S2023IT00080,Ishaan Nair,IT,5,Database Systems,57.2,98.7,2023-24
+S2024MG00128,Aditya Iyer,Management,4,Operations Management,63.3,86.8,2024-25
+S2023CM00042,Arjun Jain,B.Com,6,Corporate Finance,,100.0,2023-24
+S2024MG00163,Pooja Bhatt,Management,3,Human Resources,53.1,98.3,2024-25
+S2023MG00045,Ananya Verma,Management,5,Business Analytics,59.5,73.4,2023-24
+S2024MG00114,Arjun Kulkarni,Management,2,Business Analytics,50.8,81.3,2024-25
+S2025IT00026,Aditya Modi,IT,1,Computer Networks,59.1,82.5,2025-26
+S2025CS00024,Nisha Modi,Computer Science,5,Software Engineering,63.1,66.3,2025-26
+S2022MG00101,Ananya Joshi,Management,5,Marketing Management,105.0,92.1,2022-23
+S2023CM00117,Pooja Desai,Commerce,2,Corporate Finance,71.0,84.1,2023-24
+S2023MG00033,Parth Bhatt,Management,1,Marketing Management,28.9,62.5,2023-24
+S2024AI00063,Rohan Shah,AI,4,Deep Learning,61.9,79.8,2024-25
+S2025IT00077,Khushi Patel,it,1,Web Technologies,89.5,87.6,2025-26
+S2023CS00085,Isha Verma,Computer Science,6,Discrete Mathematics,63.1,74.9,2023-24
+S2025CS00024,Nisha Modi,COMPUTER SCIENCE,5,Theory of Computation,72.9,67.7,2025-26
+S2024CS00110,Ananya Singh,Computer Science,5,Theory of Computation,21.7,65.3,2024-25
+S2024AI00053,Rohan Vyas,AI,3,Data Engineering,59.7,71.7,2024-25
+S2022CM00168,Mira Thakkar,Commerce,5,Cost Accounting,78.5,79.9,2022-23
+S2025MG00018,Hetal Sharma,Management,5,Organisational Behaviour,33.2,71.9,2025-26
+S2025IT00144,Rahul Kulkarni,I.T.,2,Web Technologies,,84.8,2025-26
+S2022CM00168,Mira Thakkar,Commerce,5,Financial Accounting,75.3,73.4,2022-23
+S2022AI00149,Tanvi Pandya,AI,2,Machine Learning,85.0,76.8,2022-23
+S2024MG00052,Harsh Mehta,Management,1,Human Resources,51.3,64.2,2024-25
+S2025MG00089,Isha Sharma,MGMT,2,Organisational Behaviour,94.3,80.2,2025-26
+S2024AI00142,Rahul Desai,AI,5,Deep Learning,65.3,76.2,2024-25
+S2023AI00179,Mira Iyer,AI,5,Natural Language Processing,70.4,71.4,2023-24
+S2024CS00121,Aanya Modi,Computer Science,3,Algorithms,42.5,87.6,2024-25
+S2024CS00184,Dhruv Joshi,Computer Science,6,Algorithms,76.3,74.1,2024-25
+S2022CM00014,Aditya Thakkar,Commerce,1,Financial Accounting,72.6,65.7,2022-23
+S2025CS00024,Nisha Modi,Computer Science,5,Algorithms,,65.6,2025-26
+S2025IT00095,Krish Parmar,IT,6,Database Systems,63.1,60.9,2025-26
+S2022IT00031,Mira Reddy,IT,2,Computer Networks,78.3,80.0,2022-23
+S2023CM00084,Rahul Desai,Commerce,4,Business Law,,98.8,2023-24
+S2023CM00082,Jay Parmar,Commerce,5,Business Law,55.2,66.7,2023-24
+S2024AI00050,Pooja Shah,AI,3,Machine Learning,53.4,110.0,2024-25
+S2023CS00130,Rahul Thakkar,Computer Science,1,Compiler Design,73.9,76.0,2023-24
+S2022CM00109,Sneha Jain,Commerce,2,Cost Accounting,46.0,80.8,2022-23
+S2022IT00036,Riya Sharma,IT,4,Data Structures,42.3,74.5,2022-23
+S2022CS00137,Priya Mehta,Computer Science,2,Discrete Mathematics,48.3,78.5,2022-23
+S2024MG00114,Arjun Kulkarni,Management,2,Marketing Management,66.6,85.4,2024-25
+S2023AI00193,Vivaan Desai,ai,4,Statistics for AI,63.3,62.7,2023-24
+S2023AI00093,Aanya Modi,AI,6,Natural Language Processing,64.5,91.5,2023-24
+S2023IT00079,Pooja Sharma,IT,6,Computer Networks,70.7,98.1,2023-24
+S2024CM00054,Kavya Pandya,Commerce,3,Taxation,83.1,110.0,2024-25
+S2023MG00038,Kabir Vyas,Management,2,Business Analytics,60.9,60.9,2023-24
+S2023MG00002,Aditya Iyer,management,2,Organisational Behaviour,51.9,91.4,2023-24
+S2024CM00076,Hetal Mehta,Commerce,1,Financial Accounting,69.0,75.9,2024-25
+S2022CS00182,Arjun Reddy,Computer Science,4,Discrete Mathematics,43.9,97.6,2022-23
+S2023CS00130,Rahul Thakkar,Computer Science,1,Algorithms,64.2,84.6,2023-24
+S2025IT00095,Krish Parmar,IT,6,Data Structures,52.6,70.4,2025-26
+S2023MG00097,Jay Desai,Mgmt,2,Human Resources,73.4,75.3,2023-24
+S2022MG00161,Karan Sharma,Management,2,Business Analytics,79.2,82.5,2022-23
+S2023AI00107,Karan Reddy,AI,3,Statistics for AI,73.9,91.4,2023-24
+S2022AI00125,Arjun Kulkarni,AI,1,Machine Learning,49.2,72.1,2022-23
+S2023IT00138,Harsh Verma,IT,2,Operating Systems,67.9,75.1,2023-24
+S2022CS00062,Harsh Rathod,CS,2,Compiler Design,64.2,89.4,2022-23
+S2022CS00075,Harsh Verma,Computer Science,1,Compiler Design,74.0,78.7,2022-23
+S2024MG00073,Rahul Desai,Management,3,Operations Management,63.8,62.8,2024-25
+S2022IT00135,Zoya Chauhan,IT,6,Web Technologies,26.1,67.2,2022-23
+S2023AI00051,Pooja Reddy,AI,4,Statistics for AI,64.7,91.9,2023-24
+S2024AI00160,Aditya Sharma,AI,6,Deep Learning,53.8,74.7,2024-25
+S2025IT00092,Kabir Bhatt,IT,5,Database Systems,71.0,74.4,2025-26
+S2025IT00077,Khushi Patel,IT,1,Operating Systems,71.9,78.4,2025-26
+S2023CM00194,Diya Rathod,Commerce,2,Cost Accounting,56.2,67.3,2023-24
+S2024AI00183,Hetal Singh,AI,1,Statistics for AI,53.5,100.0,2024-25
+S2023CM00084,Rahul Desai,Commerce,4,Corporate Finance,41.1,100.0,2023-24
+S2023IT00020,Aarav Gupta,IT,1,Operating Systems,68.0,65.0,2023-24
+S2023AI00177,Pooja Reddy,AI,5,Natural Language Processing,61.1,99.6,2023-24
+S2025MG00044,Arjun Kulkarni,Management,2,Human Resources,60.1,74.7,2025-26
+S2023CS00136,Pooja Rathod,Computer Science,3,Theory of Computation,56.2,,2023-24
+S2023CS00105,Tanvi Trivedi,Computer Science,3,Algorithms,78.6,85.5,2023-24
+S2023MG00038,Kabir Vyas,MGMT,2,Marketing Management,74.1,,2023-24
+S2023AI00156,Ishaan Jain,AI,2,Deep Learning,45.1,50.2,2023-24
+S2025CM00154,Diya Jain,Commerce,5,Business Law,80.2,98.7,2025-26
+S2023MG00002,Aditya Iyer,Management,2,Operations Management,47.2,85.5,2023-24
+S2024AI00049,Hetal Rathod,ai,2,Deep Learning,51.5,73.2,2024-25
+S2024CS00123,Riya Iyer,Computer Science,4,Software Engineering,47.8,56.3,2024-25
+S2022CM00109,Sneha Jain,Commerce,2,Financial Accounting,49.2,71.7,2022-23
+S2024MG00007,Krish Reddy,Management,6,Organisational Behaviour,,85.9,2024-25
+S2023CM00084,Rahul Desai,Commerce,4,Taxation,43.0,90.8,2023-24
+S2022MG00101,Ananya Joshi,MGMT,5,Organisational Behaviour,73.2,80.7,2022-23
+S2022CS00164,Aanya Iyer,Computer Science,2,Compiler Design,70.9,100.0,2022-23
+S2023AI00148,Jay Nair,AI,2,Deep Learning,74.3,100.0,2023-24
+S2023CS00136,Pooja Rathod,Computer Science,3,Software Engineering,60.2,57.8,2023-24
+S2022CS00147,Yash Jain,Computer Science,5,Algorithms,70.7,92.4,2022-23
+S2024AI00011,Rahul Trivedi,AI,6,Machine Learning,75.5,72.6,2024-25
+S2025IT00001,Rahul Verma,IT,4,Operating Systems,85.3,57.9,2025-26
+S2024CM00054,Kavya Pandya,commerce,3,Business Law,,73.1,2024-25
+S2025CS00027,Kavya Sharma,Computer Science,6,Algorithms,85.4,81.7,2025-26
+S2022CS00087,Arjun Thakkar,Computer Science,6,Algorithms,43.2,100.0,2022-23
+S2022CS00075,Harsh Verma,Computer Science,1,Software Engineering,94.1,96.7,2022-23
+S2024MG00152,Rahul Sharma,Management,4,Human Resources,43.8,71.2,2024-25
+S2025MG00013,Mira Sharma,Management,1,Business Analytics,78.1,77.9,2025-26
+S2025IT00077,Khushi Patel,IT,1,Data Structures,92.9,,2025-26
+S2022CS00164,Aanya Iyer,Computer Science,2,Discrete Mathematics,63.0,86.3,2022-23
+S2023CS00130,Rahul Thakkar,Computer Science,1,Software Engineering,60.5,71.5,2023-24
+S2023CM00117,Pooja Desai,B.Com,2,Cost Accounting,71.0,91.0,2023-24
+S2024CS00029,Vivaan Patel,Computer Science,6,Discrete Mathematics,105.0,53.6,2024-25
+S2024AI00011,Rahul Trivedi,AI,6,Data Engineering,76.4,92.3,2024-25
+S2024AI00050,Pooja Shah,AI,3,Deep Learning,54.2,67.0,2024-25
+S2023AI00047,Hetal Jain,AI,6,Deep Learning,34.8,77.3,2023-24
+S2023CS00035,Arjun Shah,Computer Science,1,Discrete Mathematics,89.5,88.7,2023-24
+S2025CM00122,Mira Rathod,Commerce,1,Corporate Finance,45.8,89.2,2025-26
+S2025CM00081,Krish Jain,Commerce,6,Corporate Finance,62.9,73.3,2025-26
+S2024MG00067,Karan Bhatt,Management,3,Human Resources,64.3,79.8,2024-25
+S2025MG00018,Hetal Sharma,Management,5,Marketing Management,48.7,,2025-26
+S2023CS00085,Isha Verma,Computer Science,6,Software Engineering,59.0,78.5,2023-24
+S2024AI00049,Hetal Rathod,AI,2,Data Engineering,49.9,83.0,2024-25
+S2023IT00126,,IT,5,Computer Networks,70.2,74.8,2023-24
+S2022MG00017,Arjun Trivedi,Management,4,Business Analytics,39.6,67.1,2022-23
+S2025AI00116,Rohan Jain,AI,6,Data Engineering,46.6,78.7,2025-26
+S2023AI00107,Karan Reddy,AI,3,Machine Learning,55.8,100.0,2023-24
+S2024CM00076,Hetal Mehta,Commerce,1,Taxation,105.0,78.8,2024-25
+S2022AI00037,Rohan Verma,AI,5,Natural Language Processing,86.0,68.2,2022-23
+S2022CS00075,Harsh Verma,Comp Sci,1,Discrete Mathematics,77.0,87.1,2022-23
+S2023MG00033,Parth Bhatt,Management,1,Human Resources,50.4,72.3,2023-24
+S2022IT00012,Krish Iyer,IT,1,Operating Systems,87.7,59.6,2022-23
+S2024IT00071,Riya Pandya,IT,5,Web Technologies,45.2,93.4,2024-25
+S2025AI00078,Meet Pandya,AI,3,Deep Learning,83.7,75.3,2025-26
+S2024CS00043,Sneha Trivedi,Computer Science,4,Discrete Mathematics,,85.1,2024-25
+S2025AI00174,Kabir Trivedi,AI,1,Statistics for AI,78.1,89.4,2025-26
+S2025MG00004,Mira Trivedi,Management,3,Organisational Behaviour,,91.1,2025-26
+S2025CS00158,Isha Modi,Computer Science,3,Software Engineering,62.9,51.0,2025-26
+S2022CS00103,Ishaan Gupta,Computer Science,3,Theory of Computation,17.2,73.0,2022-23
+S2022IT00030,Priya Nair,I.T.,1,Operating Systems,84.5,71.8,2022-23
+S2022CM00055,Priya Shah,Commerce,5,Business Law,79.0,68.6,2022-23
+S2024CM00134,Priya Parmar,B.Com,1,Financial Accounting,34.6,83.2,2024-25
+S2024CS00184,Dhruv Joshi,Computer Science,6,Compiler Design,47.4,81.3,2024-25
+S2022CM00191,Rohan Patel,commerce,6,Cost Accounting,61.7,87.2,2022-23
+S2024AI00183,Hetal Singh,AI,1,Deep Learning,60.1,96.3,2024-25
+S2022MG00161,Karan Sharma,management,2,Human Resources,89.1,80.5,2022-23
+S2025AI00116,Rohan Jain,A.I.,6,Statistics for AI,32.2,77.7,2025-26
+S2023AI00051,Pooja Reddy,AI,4,Machine Learning,40.1,81.1,2023-24
+S2022CM00176,Ishaan Verma,Commerce,1,Taxation,75.3,84.3,2022-23
+S2025IT00091,Zoya Bhatt,IT,5,Operating Systems,45.4,70.4,2025-26
+S2023CS00136,Pooja Rathod,Computer Science,3,Algorithms,59.5,58.2,2023-24
+S2022CS00034,Harsh Iyer,Computer Science,5,Algorithms,69.4,79.6,2022-23
+S2022MG00187,Neha Nair,Management,1,Business Analytics,39.8,83.2,2022-23
+S2025CS00170,Kavya Joshi,Computer Science,4,Compiler Design,68.7,100.0,2025-26
+S2024MG00073,Rahul Desai,Management,3,Business Analytics,76.4,59.9,2024-25
+S2024CS00043,Sneha Trivedi,Computer Science,4,Compiler Design,59.9,86.5,2024-25
+S2022AI00189,Arjun Rathod,AI,3,Natural Language Processing,81.0,,2022-23
+S2023CM00048,Rohan Mehta,Commerce,2,Business Law,100.0,87.4,2023-24
+S2023CS00157,Parth Sharma,COMPUTER SCIENCE,6,Compiler Design,67.9,79.6,2023-24
+S2023MG00088,Jay Iyer,Management,4,Human Resources,48.9,94.3,2023-24
+S2023MG00045,Ananya Verma,Management,5,Organisational Behaviour,56.7,80.0,2023-24
+S2025IT00025,Arjun Rathod,IT,6,Data Structures,90.3,78.4,2025-26
+S2024MG00167,Ananya Gupta,Management,5,Business Analytics,70.9,75.1,2024-25
+S2025MG00074,Kabir Rathod,Management,5,Business Analytics,100.0,58.3,2025-26
+S2024IT00015,Arjun Pandya,IT,6,Web Technologies,50.5,60.0,2024-25
+S2022CS00064,Neha Sharma,Computer Science,6,Software Engineering,75.9,68.8,2022-23
+S2025MG00162,Ishaan Kulkarni,Management,6,Marketing Management,56.3,79.1,2025-26
+S2022CS00139,Isha Joshi,COMPUTER SCIENCE,6,Theory of Computation,87.4,78.5,2022-23
+S2022CS00034,Harsh Iyer,computer science,5,Software Engineering,44.5,72.6,2022-23
+S2023IT00083,Ananya Chauhan,IT,3,Database Systems,74.1,82.2,2023-24
+S2022AI00189,Arjun Rathod,AI,3,Data Engineering,56.3,92.3,2022-23
+S2025IT00112,Parth Reddy,IT,1,Computer Networks,39.8,74.0,2025-26
+S2023CS00130,Rahul Thakkar,Computer Science,1,Discrete Mathematics,56.5,67.1,2023-24
+S2023MG00066,Hetal Desai,Management,4,Business Analytics,57.6,91.6,2023-24
+S2025AI00061,Mira Gupta,AI,4,Data Engineering,64.6,67.0,2025-26
+S2023CS00035,Arjun Shah,Computer Science,1,Theory of Computation,74.4,88.9,2023-24
+S2022CM00191,Rohan Patel,Commerce,6,Business Law,73.5,90.3,2022-23
+S2022CM00143,Karan Iyer,Commerce,4,Cost Accounting,92.2,72.3,2022-23
+S2023CM00048,Rohan Mehta,commerce,2,Corporate Finance,100.0,93.5,2023-24
+S2022CS00087,Arjun Thakkar,Computer Science,6,Theory of Computation,48.6,95.3,2022-23
+S2023AI00150,Meet Modi,AI,1,Deep Learning,71.2,80.0,2023-24
+S2024AI00183,Hetal Singh,AI,1,Data Engineering,56.8,95.8,2024-25
+S2023IT00080,Ishaan Nair,IT,5,Operating Systems,71.3,99.9,2023-24
+S2023CS00085,Isha Verma,Computer Science,6,Algorithms,35.5,59.8,2023-24
+S2024CM00054,Kavya Pandya,Commerce,3,Financial Accounting,54.9,82.7,2024-25
+S2025CS00106,Diya Rathod,Computer Science,2,Software Engineering,48.2,100.0,2025-26
+S2022CS00065,Hetal Shah,Computer Science,1,Algorithms,70.9,74.8,2022-23
+S2025MG00074,Kabir Rathod,Management,5,Human Resources,99.9,62.3,2025-26
+S2024MG00007,Krish Reddy,Management,6,Marketing Management,67.5,76.3,2024-25
+S2025CM00059,Zoya Bhatt,Commerce,5,Taxation,58.6,97.7,2025-26
+S2025IT00068,Diya Jain,IT,1,Web Technologies,60.4,73.4,2025-26
+S2023CS00094,Krish Verma,Computer Science,3,Compiler Design,76.4,70.9,2023-24
+S2024AI00016,Hetal Modi,AI,2,Data Engineering,81.5,94.0,2024-25
+S2023AI00093,Aanya Modi,AI,6,Data Engineering,64.0,99.9,2023-24
+S2024CS00123,Riya Iyer,Computer Science,4,Discrete Mathematics,62.6,73.2,2024-25
+S2025CS00100,Pooja Parmar,Computer Science,2,Theory of Computation,57.7,76.4,2025-26
+S2024AI00108,Tanvi Kulkarni,Artificial Intelligence,2,Statistics for AI,53.0,51.5,2024-25
+S2024IT00127,Kavya Parmar,IT,3,Operating Systems,73.3,84.8,2024-25
+S2024CS00123,Riya Iyer,Computer Science,4,Algorithms,45.9,56.9,2024-25
+S2023AI00193,Vivaan Desai,AI,4,Deep Learning,73.0,73.3,2023-24
+S2023IT00111,Ishaan Desai,IT,2,Computer Networks,57.8,72.4,2023-24
+S2024CS00184,Dhruv Joshi,Computer Science,6,Discrete Mathematics,46.3,80.2,2024-25
+S2022MG00101,Ananya Joshi,Management,5,Human Resources,57.2,77.3,2022-23
+S2025CS00158,Isha Modi,Computer Science,3,Theory of Computation,69.0,43.5,2025-26
+S2024MG00128,Aditya Iyer,Management,4,Human Resources,55.1,76.5,2024-25
+S2024MG00129,Aarav Jain,Management,2,Business Analytics,56.6,71.0,2024-25
+S2022IT00153,Yash Pandya,IT,5,Computer Networks,54.9,71.3,2022-23
+S2023IT00020,Aarav Gupta,it,1,Database Systems,70.0,52.4,2023-24
+S2025CM00099,Hetal Mehta,Commerce,4,Taxation,62.7,100.0,2025-26
+S2024CS00121,Aanya Modi,Computer Science,3,Software Engineering,59.3,79.8,2024-25
+S2024CM00069,Karan Kulkarni,Commerce,1,Business Law,46.3,70.9,2024-25
+S2025MG00044,Arjun Kulkarni,Management,2,Operations Management,52.1,87.9,2025-26
+S2025CM00039,Vivaan Parmar,Commerce,4,Taxation,65.1,78.7,2025-26
+S2024CM00032,Yash Chauhan,Commerce,5,Business Law,95.2,97.1,2024-25
+S2025MG00018,Hetal Sharma,Management,5,Human Resources,36.7,71.9,2025-26
+S2022IT00036,Riya Sharma,IT,4,Web Technologies,6.4,69.4,2022-23
+S2022CS00103,Ishaan Gupta,Computer Science,3,Compiler Design,45.7,78.9,2022-23
+S2022IT00036,Riya Sharma,IT,4,Computer Networks,21.4,70.9,2022-23
+S2025MG00089,Isha Sharma,Management,2,Marketing Management,80.1,98.0,2025-26
+S2022CS00087,Arjun Thakkar,Computer Science,6,Software Engineering,33.9,100.0,2022-23
+S2023AI00113,Kabir Singh,AI,6,Data Engineering,68.3,76.8,2023-24
+S2025AI00174,Kabir Trivedi,ai,1,Machine Learning,87.1,90.2,2025-26
+S2022AI00189,Arjun Rathod,AI,3,Deep Learning,59.2,90.9,2022-23
+S2024CM00069,Karan Kulkarni,Commerce,1,Financial Accounting,47.2,83.4,2024-25
+S2025IT00192,Nisha Parmar,IT,6,Computer Networks,79.6,69.8,2025-26
+S2022CS00103,Ishaan Gupta,CS,3,Discrete Mathematics,33.3,81.2,2022-23
+S2022CS00164,Aanya Iyer,Computer Science,2,Algorithms,80.7,100.0,2022-23
+S2025IT00112,Parth Reddy,IT,1,Operating Systems,42.8,69.5,2025-26

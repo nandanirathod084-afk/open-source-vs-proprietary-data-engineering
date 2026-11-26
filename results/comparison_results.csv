@@ -1,0 +1,11 @@
+Criteria,Open-Source Stack,Proprietary Stack (simulated),Basis
+Licensing,"Free open licences (e.g. Apache 2.0, PostgreSQL licence)",Commercial licence / subscription; vendor terms apply,Descriptive
+Infrastructure requirement,Must provision & manage own server(s),Cloud managed services; needs internet & subscription,Descriptive
+Technical support,Community forums; paid support optional,Vendor SLA-backed support plans,Descriptive
+Scalability,3 / 5,5 / 5,Team judgement (1-5)
+Interoperability,5 / 5,3 / 5,Team judgement (1-5)
+Ease of maintenance,2 / 5,4 / 5,Team judgement (1-5)
+Vendor independence,5 / 5,2 / 5,Team judgement (1-5)
+Setup speed for beginners,3 / 5,4 / 5,Team judgement (1-5)
+Estimated total cost (per year),"$3,084","$4,427",Estimate (assumption-based)
+"Processing time (50,000 records)",0.573 s,1.196 s,Local prototype timing (simulation)
